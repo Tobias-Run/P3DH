@@ -1,6 +1,6 @@
 lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen,korrekturen_je_einreichung,umfangsklasse,max_fassungen,n_hoch,n_findings,hat_befund,hat_korrigiert
 097900BEF50000000569,"Prvá stavebná sporiteľňa, a.s.",Slovakia,Other highest EEA,1,1,0,0.0000,1-3,1,0,0,nein,nein
-0W2PZJM8XOY22M4GG883,DekaBank Deutsche Girozentrale,Germany,Large highest EEA,15,15,0,0.0000,9+,1,4,10,ja,nein
+0W2PZJM8XOY22M4GG883,DekaBank Deutsche Girozentrale,Germany,Large highest EEA,15,15,0,0.0000,9+,1,4,11,ja,nein
 0W5QHUNYV4W7GJO62R27,HYPO TIROL BANK AG,Austria,Other highest EEA,7,7,0,0.0000,4-8,1,0,0,nein,nein
 1FOLRR5RWTWWI397R131,Aktiebolaget Svensk Exportkredit,Sweden,Large highest EEA,23,16,7,0.3043,9+,3,8,24,ja,ja
 1VUV7VQFKUOQSJ21A208,Credit agricole corporate and investment bank,France,Large subsidiaries,4,4,0,0.0000,4-8,1,0,0,nein,nein
@@ -21,7 +21,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 213800C78WI8VFJCYR09,Sparekassen Bredebro,Denmark,Other highest EEA,7,5,2,0.2857,4-8,2,0,0,nein,ja
 213800CBW4NPFP73ZK64,ANCORIA INVESTMENTS PLC,Cyprus,Other highest EEA,9,9,0,0.0000,9+,1,0,0,nein,nein
 213800CQ92347ZCS9V73,"ATLÂNTICO EUROPA, SGPS, SA",Portugal,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
-213800DBQIB6VBNU5C64,Alpha Bank S.A.,Greece,Large highest EEA,12,12,0,0.0000,9+,1,38,48,ja,nein
+213800DBQIB6VBNU5C64,Alpha Bank S.A.,Greece,Large highest EEA,12,12,0,0.0000,9+,1,38,49,ja,nein
 213800GO21RWIB6O9Q29,Middelfart Sparekasse,Denmark,Other highest EEA,4,4,0,0.0000,4-8,1,1,6,ja,nein
 213800HDJ876ACJXXD05,AIKGROUP (CY) LIMITED,Cyprus,Large highest EEA,6,6,0,0.0000,4-8,1,0,0,nein,nein
 213800JF3JFF6MMR2P36,Fynske Bank A/S,Denmark,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
@@ -38,7 +38,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 213800UIIZ6YSEQB5S26,Clearstream Fund Centre Holding S.A.,Luxembourg,Other highest EEA,5,5,0,0.0000,4-8,1,0,2,ja,nein
 213800UK7516IBWZO445,Borbjerg Sparekasse,Denmark,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
 213800UYAHIRLZ4NSN67,Lån & Spar Bank A/S,Denmark,Other highest EEA,9,9,0,0.0000,9+,1,0,0,nein,nein
-213800X3Q9LSAKRUWY91,KBC Groupe,Belgium,Large highest EEA,22,18,4,0.1818,9+,3,0,8,ja,ja
+213800X3Q9LSAKRUWY91,KBC Groupe,Belgium,Large highest EEA,22,18,4,0.1818,9+,3,4,46,ja,ja
 213800ZOI1EW481WPV90,FCM Bank Ltd,Malta,Other highest EEA,3,3,0,0.0000,1-3,1,0,0,nein,nein
 22210058UCKT3BJTCN24,OTP Luxembourg S.à r.l.,Luxembourg,Large subsidiaries,8,8,0,0.0000,4-8,1,2,9,ja,nein
 222100PG81CES7H3HZ28,Aneto S.à r.l.,Luxembourg,Other highest EEA,5,5,0,0.0000,4-8,1,0,5,ja,nein
@@ -62,7 +62,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 2G5BKIC2CB69PRJH1W31,Barclays Bank Ireland plc,Ireland,Large highest EEA,17,17,0,0.0000,9+,1,6,54,ja,nein
 2W8N8UU78PMDQKZENC08,Intesa Sanpaolo S.p.A.,Italy,Large highest EEA,18,16,2,0.1111,9+,3,0,5,ja,ja
 2ZCNRR8UK83OBTEK2170,UniCredit Bank GmbH,Germany,Large subsidiaries,12,12,0,0.0000,9+,1,1,7,ja,nein
-31570010000000004460,Raiffeisenbank a.s.,Czech,Large subsidiaries,7,6,1,0.1429,4-8,2,0,0,nein,ja
+31570010000000004460,Raiffeisenbank a.s.,Czech,Large subsidiaries,7,6,1,0.1429,4-8,2,0,1,ja,ja
 31570014BNQ1Q99CNQ35,PPF Financial Holdings AS,Czech,Large highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
 31570020000000004154,"Privatbanka, a.s.",Slovakia,Other highest EEA,1,1,0,0.0000,1-3,1,0,0,nein,nein
 3157002JBFAI478MD587,"Tatra banka, a.s.",Slovakia,Large subsidiaries,28,19,9,0.3214,9+,3,33,37,ja,ja
@@ -77,7 +77,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 3M5E1GQGKL17HI6CPN30,Jyske Bank A/S,Denmark,Large highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
 3TK20IVIUJ8J3ZU0QE75,ING Bank N.V.,Netherlands,Large subsidiaries,6,6,0,0.0000,4-8,1,19,27,ja,nein
 485100FX5Y9YLAQLNP12,Revolut Holdings Europe UAB,Lithuania,Large highest EEA,8,8,0,0.0000,4-8,1,0,2,ja,nein
-5299000F1CGJQ8NAXQ58,MERKANTI BANK LTD,Malta,Other highest EEA,5,5,0,0.0000,4-8,1,0,17,ja,nein
+5299000F1CGJQ8NAXQ58,MERKANTI BANK LTD,Malta,Other highest EEA,5,5,0,0.0000,4-8,1,0,18,ja,nein
 5299000PCY1EP8QJFV48,United Bulgarian Bank AD,Bulgaria,Large subsidiaries,7,7,0,0.0000,4-8,1,0,0,nein,nein
 5299000R7WZOVIFHLN21,BFS SozialFinanz AG,Germany,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
 5299001ADI8FLGT0GU28,Sparkasse KölnBonn,Germany,Other highest EEA,6,6,0,0.0000,4-8,1,0,1,ja,nein
@@ -146,7 +146,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 529900N2ZB1B52JB2F83,CASSA CENTRALE RAIFFEISEN DELL'ALTO ADIGE - RAIFFEISEN-LANDESBANK SUEDTIROL A.G.,Italy,Other highest EEA,7,7,0,0.0000,4-8,1,0,0,nein,nein
 529900NJYUGRO908KV84,ALLIANZ BULGARIA HOLDING,Bulgaria,Other highest EEA,5,5,0,0.0000,4-8,1,3,3,ja,nein
 529900NNQW9IAE32GQ07,GRAWE-Vermögensverwaltung,Austria,Other highest EEA,6,6,0,0.0000,4-8,1,0,0,nein,nein
-529900ODI3047E2LIV03,Nordea Bank Abp,Finland,Large highest EEA,17,16,1,0.0588,9+,2,7,53,ja,ja
+529900ODI3047E2LIV03,Nordea Bank Abp,Finland,Large highest EEA,17,16,1,0.0588,9+,2,8,53,ja,ja
 529900OE1FOAM50XLP72,Liechtensteinische Landesbank AG,Liechtenstein,Large highest EEA,6,3,3,0.5000,4-8,3,0,0,nein,ja
 529900OKPZTTS50FXP26,Advanzia Bank S.A.,Luxembourg,Other highest EEA,10,5,5,0.5000,9+,3,0,0,nein,ja
 529900OLW8QPFMTBDC23,Neue Bank AG,Liechtenstein,Other highest EEA,2,2,0,0.0000,1-3,1,0,0,nein,nein
@@ -196,8 +196,8 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 54930056FHWP7GIWYY08,Morgan Stanley Europe SE,Germany,Large highest EEA,2,2,0,0.0000,1-3,1,0,0,nein,nein
 54930056IRBXK0Q1FP96,"Abanca Corporacion Bancaria, S.A.",Spain,Large highest EEA,5,5,0,0.0000,4-8,1,0,1,ja,nein
 54930060Q00W1SRIUI57,vdk bank,Belgium,Other highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
-5493006QMFDDMYWIAM13,"Banco Santander, S.A.",Spain,Large highest EEA,22,19,3,0.1364,9+,2,0,51,ja,ja
-5493006Z4NTMNDDBGL49,ECCM Bank plc,Malta,Other highest EEA,5,5,0,0.0000,4-8,1,0,1,ja,nein
+5493006QMFDDMYWIAM13,"Banco Santander, S.A.",Spain,Large highest EEA,22,19,3,0.1364,9+,2,1,50,ja,ja
+5493006Z4NTMNDDBGL49,ECCM Bank plc,Malta,Other highest EEA,5,5,0,0.0000,4-8,1,0,2,ja,nein
 5493007BWYDPQZLZ0Y27,HYPO NOE Landesbank für Niederösterreich und Wien AG,Austria,Other highest EEA,13,10,3,0.2308,9+,3,0,1,ja,ja
 5493007QRSX9DS2CM858,China Construction Bank (Europe) S.A.,Luxembourg,Other highest EEA,3,3,0,0.0000,1-3,1,0,0,nein,nein
 5493007S4JE930SIUE86,ING Holding Deutschland GmbH,Germany,Large subsidiaries,17,12,5,0.2941,9+,3,8,54,ja,ja
@@ -223,17 +223,17 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 549300FRBP5L0O1HY885,Sparbanken Syd,Sweden,Other highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
 549300G3C8M0WXQCWH61,Caja Laboral Popular Coop. de Crédito,Spain,Other highest EEA,6,6,0,0.0000,4-8,1,0,1,ja,nein
 549300GKFG0RYRRQ1414,DNB BANK ASA,Norway,Large highest EEA,19,18,1,0.0526,9+,2,476,491,ja,ja
-549300HFEHJOXGE4ZE63,SFIL S.A.,France,Large highest EEA,19,15,4,0.2105,9+,3,0,20,ja,ja
+549300HFEHJOXGE4ZE63,SFIL S.A.,France,Large highest EEA,19,15,4,0.2105,9+,3,0,22,ja,ja
 549300HUKIA1IZQHFZ83,Erste Bank der oesterreichischen Sparkassen AG,Austria,Large subsidiaries,7,7,0,0.0000,4-8,1,0,0,nein,nein
 549300IQZVZ949N37S44,Euroclear Holding,Belgium,Large highest EEA,14,14,0,0.0000,9+,1,6,65,ja,nein
 549300IRGNL8Q3O8Y413,Eurobank Bulgaria,Bulgaria,Large subsidiaries,5,5,0,0.0000,4-8,1,5,5,ja,nein
 549300J0GSZ83GTKBZ89,OTP banka d.d.,Slovenia,Large subsidiaries,5,5,0,0.0000,4-8,1,0,1,ja,nein
-549300JB1P61FUTPEZ75,"Všeobecná úverová banka, a.s.",Slovakia,Large subsidiaries,20,18,2,0.1000,9+,2,16,121,ja,ja
+549300JB1P61FUTPEZ75,"Všeobecná úverová banka, a.s.",Slovakia,Large subsidiaries,20,18,2,0.1000,9+,2,15,121,ja,ja
 549300JECLPX13NZLU57,Danske Andelskassers Bank A/S,Denmark,Other highest EEA,6,6,0,0.0000,4-8,1,0,0,nein,nein
 549300JSC82O1L4XV837,Nordnet - Grupp,Sweden,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
 549300KOORG6SN9LMO68,IIG Bank (Malta) Ltd,Malta,Other highest EEA,6,5,1,0.1667,4-8,2,0,0,nein,ja
 549300L1IEXJYJ2NUV45,Sparekassen Danmark,Denmark,Other highest EEA,5,5,0,0.0000,4-8,1,0,3,ja,nein
-549300L7YCATGO57ZE10,FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.),Italy,Large highest EEA,18,18,0,0.0000,9+,1,0,55,ja,nein
+549300L7YCATGO57ZE10,FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.),Italy,Large highest EEA,18,18,0,0.0000,9+,1,0,53,ja,nein
 549300LYFYVPUCG6SY25,"Banco Cooperativo Español, S.A.",Spain,Other highest EEA,6,6,0,0.0000,4-8,1,0,1,ja,nein
 549300M2IHOB9P5WE714,Swissquote Bank Europe S.A,Luxembourg,Other highest EEA,5,5,0,0.0000,4-8,1,0,1,ja,nein
 549300M6HRHPF3NQBP83,SPAREBANK 1 BOLIGKREDITT AS,Norway,Other highest EEA,3,3,0,0.0000,1-3,1,0,6,ja,nein
@@ -244,7 +244,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 549300O2UN9JLME31F08,UniCredit Banka Slovenija d.d.,Slovenia,Large subsidiaries,11,5,6,0.5455,9+,6,0,4,ja,ja
 549300O3HXYXXUHR0897,Klarna - Grupp,Sweden,Other highest EEA,8,8,0,0.0000,4-8,1,0,0,nein,nein
 549300OL514RA0SXJJ44,Clearstream Banking S.A.,Luxembourg,Large subsidiaries,4,4,0,0.0000,4-8,1,0,0,nein,nein
-549300OLBL49CW8CT155,"Ibercaja Banco, S.A.",Spain,Large highest EEA,17,16,1,0.0588,9+,2,79,79,ja,ja
+549300OLBL49CW8CT155,"Ibercaja Banco, S.A.",Spain,Large highest EEA,17,16,1,0.0588,9+,2,78,79,ja,ja
 549300OMTXWX1144LP69,"Akciju sabiedrība ""Reģionālā investīciju banka""",Latvia,Other highest EEA,9,5,4,0.4444,9+,3,0,0,nein,ja
 549300PZMFIQR79Q0T97,Íslandsbanki hf.,Iceland,Large highest EEA,14,10,4,0.2857,9+,3,0,2,ja,ja
 549300Q3OIWRHQUQM052,SpareBank 1 Sør-Norge,Norway,Large highest EEA,9,9,0,0.0000,9+,1,86,315,ja,nein
@@ -259,12 +259,12 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 549300TEJKOLFN65KR76,BNF Bank plc,Malta,Other highest EEA,6,6,0,0.0000,4-8,1,0,0,nein,nein
 549300TJREQ7GHIXWR36,Swedbank Hypotek AB,Sweden,Large subsidiaries,17,15,2,0.1176,9+,2,0,0,nein,ja
 549300TK038P6EV4YU51,AB Artea bankas,Lithuania,Large highest EEA,7,7,0,0.0000,4-8,1,0,24,ja,nein
-549300TL5406IC1XKD09,Saxo Bank A/S,Denmark,Large highest EEA,10,7,3,0.3000,9+,2,0,1,ja,ja
+549300TL5406IC1XKD09,Saxo Bank A/S,Denmark,Large highest EEA,10,7,3,0.3000,9+,2,0,2,ja,ja
 549300TLZPT6JELDWM92,Landsbankinn hf.,Iceland,Large highest EEA,3,3,0,0.0000,1-3,1,0,0,nein,nein
 549300TRUWO2CD2G5692,"UNICREDIT, SOCIETA' PER AZIONI",Italy,Large highest EEA,16,16,0,0.0000,9+,1,0,62,ja,nein
 549300TTZTKBUFKWH890,The Cyprus Development Bank Public Company Ltd,Cyprus,Other highest EEA,8,8,0,0.0000,4-8,1,0,4,ja,nein
 549300U4LIZV0REEQQ46,"Kutxabank, S.A.",Spain,Large highest EEA,16,16,0,0.0000,9+,1,0,48,ja,nein
-549300UARE5MHTBUPJ19,Promontoria 19 Coöperatie U.A.,Netherlands,Large highest EEA,4,4,0,0.0000,4-8,1,4,4,ja,nein
+549300UARE5MHTBUPJ19,Promontoria 19 Coöperatie U.A.,Netherlands,Large highest EEA,4,4,0,0.0000,4-8,1,4,5,ja,nein
 549300UOX05QGUJJ5707,Stadshypotek AB,Sweden,Large subsidiaries,8,8,0,0.0000,4-8,1,6,29,ja,nein
 549300URJH9VSI58CS32,"Banco Santander Totta, SA",Portugal,Large subsidiaries,13,13,0,0.0000,9+,1,71,94,ja,nein
 549300UY81ESCZJ0GR95,First Investment Bank,Bulgaria,Large highest EEA,20,12,8,0.4000,9+,5,16,20,ja,ja
@@ -274,7 +274,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 549300WDT1HWUMTUW770,Standard Chartered Bank AG,Germany,Other highest EEA,6,3,3,0.5000,4-8,3,0,1,ja,ja
 549300X34UUBDEUL1Z91,HSBC Bank Malta p.l.c.,Malta,Large subsidiaries,11,11,0,0.0000,9+,1,0,16,ja,nein
 549300XGJX6FOWLOI640,FIDEURAM - INTESA SANPAOLO PRIVATE BANKING S.P.A.,Italy,Large subsidiaries,8,5,3,0.3750,4-8,2,0,0,nein,ja
-549300XWJHRKLHU2PS28,ERSTE csoport,Hungary,Large subsidiaries,9,9,0,0.0000,9+,1,16,52,ja,nein
+549300XWJHRKLHU2PS28,ERSTE csoport,Hungary,Large subsidiaries,9,9,0,0.0000,9+,1,17,52,ja,nein
 549300YV6LXRPJO3U576,Merkur Andelskasse,Denmark,Other highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
 549300YW95G1VBBGGV07,"AS ""SEB banka""",Latvia,Large subsidiaries,7,7,0,0.0000,4-8,1,0,0,nein,nein
 549300Z7V2WOFIMUEK50,UniCredit Bulbank AD,Bulgaria,Large subsidiaries,17,6,11,0.6471,9+,10,0,7,ja,ja
@@ -295,10 +295,10 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 635400F6HLXKXNJJX605,EXIM BANCA ROMANEASCA S.A.,Romania,Large highest EEA,10,10,0,0.0000,9+,1,0,5,ja,nein
 635400JLGKETPVVGPW53,De Lage Landen International B.V.,Netherlands,Large subsidiaries,4,4,0,0.0000,4-8,1,0,0,nein,nein
 635400L14KNHZXPUZM19,Bank of Cyprus Holdings Public Limited Company,Ireland,Large highest EEA,18,18,0,0.0000,9+,1,0,14,ja,nein
-635400LCCIYHUL6ELA34,USB European (Holdings) Limited,Ireland,Other highest EEA,5,5,0,0.0000,4-8,1,0,1,ja,nein
-6TJCK1B7E7UTXP528Y04,Citigroup Global Markets Europe AG,Germany,Large highest EEA,19,12,7,0.3684,9+,4,0,0,nein,ja
+635400LCCIYHUL6ELA34,USB European (Holdings) Limited,Ireland,Other highest EEA,5,5,0,0.0000,4-8,1,0,2,ja,nein
+6TJCK1B7E7UTXP528Y04,Citigroup Global Markets Europe AG,Germany,Large highest EEA,19,12,7,0.3684,9+,4,0,3,ja,ja
 724500973ODKK3IFQ447,Adyen N.V.,Netherlands,Other highest EEA,6,6,0,0.0000,4-8,1,0,11,ja,nein
-724500A1FNICHSDF2I11,ASN Bank N.V.,Netherlands,Large highest EEA,15,15,0,0.0000,9+,1,54,80,ja,nein
+724500A1FNICHSDF2I11,ASN Bank N.V.,Netherlands,Large highest EEA,15,15,0,0.0000,9+,1,54,77,ja,nein
 724500AG21Z9GIJE4735,WP XII Financial Holdings Coöperatief U.A.,Netherlands,Other highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
 724500AH42V5X8BCPE49,Achmea Bank N.V.,Netherlands,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
 724500BICUQ0LF1AH770,Nationale-Nederlanden Bank N.V.,Netherlands,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
@@ -348,7 +348,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 815600BEE9123CD92E12,BANCA VALSABBINA SOCIETA' COOPERATIVA PER AZIONI (IN BREVE LA VALSABBINA),Italy,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
 815600DDCE9083CAC598,MEDIOBANCA PREMIER S.P.A.,Italy,Large subsidiaries,19,15,4,0.2105,9+,3,4,20,ja,ja
 815600E4E6DCD2D25E30,BANCO BPM SOCIETA' PER AZIONI,Italy,Large highest EEA,18,18,0,0.0000,9+,1,2,16,ja,nein
-815600F24AE25C9D1B94,MAURIZIO SELLA - SOCIETA' IN ACCOMANDITA PER AZIONI,Italy,Other highest EEA,11,7,4,0.3636,9+,3,0,27,ja,ja
+815600F24AE25C9D1B94,MAURIZIO SELLA - SOCIETA' IN ACCOMANDITA PER AZIONI,Italy,Other highest EEA,11,7,4,0.3636,9+,3,0,28,ja,ja
 815600FDD3EB3EA03194,BANCA POPOLARE DEL LAZIO SOCIETA' COOPERATIVA,Italy,Other highest EEA,6,6,0,0.0000,4-8,1,0,0,nein,nein
 851WYGNLUQLFZBSYGB56,COMMERZBANK Aktiengesellschaft,Germany,Large highest EEA,26,19,7,0.2692,9+,3,120,220,ja,ja
 894500N55FUZ70ZQ1784,Green Opera Finance Invest AB,Sweden,Other highest EEA,7,6,1,0.1429,4-8,2,0,0,nein,ja
@@ -366,10 +366,10 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 959800LQ598A5RQASA61,"Banca March, S.A.",Spain,Other highest EEA,9,9,0,0.0000,9+,1,1,7,ja,nein
 959800R86KE31EAVRC30,LIBERTY PARTNERS S.L.U.,Spain,Other highest EEA,8,6,2,0.2500,4-8,2,0,0,nein,ja
 959800VHSP2QBPNRF210,"Bank of Africa Europe, S.A.",Spain,Other highest EEA,6,6,0,0.0000,4-8,1,9,10,ja,nein
-96950001WI712W7PQG45,RCI Banque,France,Large highest EEA,21,12,9,0.4286,9+,5,170,361,ja,ja
+96950001WI712W7PQG45,RCI Banque,France,Large highest EEA,21,12,9,0.4286,9+,5,172,361,ja,ja
 9695000CG7B84NLR5984,Confédération Nationale du Crédit Mutuel,France,Large highest EEA,12,11,1,0.0833,9+,2,0,3,ja,ja
 9695002JOWSRCLLLNY11,Edmond de Rothschild (France),France,Other highest EEA,5,5,0,0.0000,4-8,1,0,0,nein,nein
-9695002K2HDLD20JU790,AGENCE FRANCE LOCALE - SOCIETE TERRITORIALE,France,Other highest EEA,5,5,0,0.0000,4-8,1,0,7,ja,nein
+9695002K2HDLD20JU790,AGENCE FRANCE LOCALE - SOCIETE TERRITORIALE,France,Other highest EEA,5,5,0,0.0000,4-8,1,0,9,ja,nein
 96950041VJ1QP0B69503,Crédit mutuel Arkéa,France,Large subsidiaries,16,16,0,0.0000,9+,1,2,193,ja,nein
 96950066U5XAAIRCPA78,La Banque Postale,France,Large highest EEA,2,1,1,0.5000,1-3,2,0,0,nein,ja
 9695007EQZDL89LUW373,Banque Banorient France,France,Other highest EEA,5,5,0,0.0000,4-8,1,3,3,ja,nein
@@ -377,7 +377,7 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 969500A4IPKVUBH3CA90,Banque Delubac et Cie,France,Other highest EEA,1,1,0,0.0000,1-3,1,0,5,ja,nein
 969500A9SZ8YP1810S21,Caisse d'épargne et de prévoyance Aquitaine Poitou-Charentes,France,Large subsidiaries,3,3,0,0.0000,1-3,1,0,0,nein,nein
 969500AGACQ54Q3UF243,Caisse régionale de crédit agricole mutuel de Centre France - Crédit agricole  Centre France (3ème du nom),France,Large subsidiaries,4,4,0,0.0000,4-8,1,0,0,nein,nein
-969500B5DNR7Q1ACGD23,Caisse régionale de crédit agricole mutuel Atlantique Vendée,France,Large subsidiaries,7,5,2,0.2857,4-8,2,47,69,ja,ja
+969500B5DNR7Q1ACGD23,Caisse régionale de crédit agricole mutuel Atlantique Vendée,France,Large subsidiaries,7,5,2,0.2857,4-8,2,47,70,ja,ja
 969500CJCTMI93QJKK89,Axa banque,France,Other highest EEA,6,3,3,0.5000,4-8,3,16,52,ja,ja
 969500EVOBAGHKZEXA33,Banque populaire Alsace Lorraine Champagne,France,Large subsidiaries,4,4,0,0.0000,4-8,1,0,0,nein,nein
 969500EYG6U339D3TI84,Crédit Foncier de France,France,Large subsidiaries,9,7,2,0.2222,9+,2,1,3,ja,ja
@@ -408,9 +408,9 @@ lei,bank_name,country,institution_type,n_einreichungen,n_meldungen,n_korrekturen
 984500ADEE3DE4F14F51,Kompasbank A/S,Denmark,Other highest EEA,8,5,3,0.3750,4-8,2,0,2,ja,ja
 984500E4D07499C10435,TBI FINANCIAL SERVICES B.V.,Netherlands,Other highest EEA,11,7,4,0.3636,9+,3,3,4,ja,ja
 9CZ7TVMR36CYD5TZBS50,Banque Internationale à Luxembourg,Luxembourg,Large highest EEA,18,17,1,0.0556,9+,2,11,65,ja,ja
-9KOGW2C2FCIOJQ7FF485,"Česká spořitelna, a.s.",Czech,Large subsidiaries,15,14,1,0.0667,9+,2,71,137,ja,ja
+9KOGW2C2FCIOJQ7FF485,"Česká spořitelna, a.s.",Czech,Large subsidiaries,15,14,1,0.0667,9+,2,73,137,ja,ja
 9ZHRYM6F437SQJ6OUG95,Raiffeisen Bank International AG,Austria,Large highest EEA,22,18,4,0.1818,9+,2,8,147,ja,ja
-A5GWLFH3KM7YV2SFQL84,Belfius Bank,Belgium,Large highest EEA,19,18,1,0.0526,9+,2,182,349,ja,ja
+A5GWLFH3KM7YV2SFQL84,Belfius Bank,Belgium,Large highest EEA,19,18,1,0.0526,9+,2,183,349,ja,ja
 AT0000000000043000VB,VOLKSBANK WIEN AG VB,Austria,Large highest EEA,11,7,4,0.3636,9+,2,29,32,ja,ja
 B64D6Y3LBJS4ANNPCU93,NIBC Bank N.V.,Netherlands,Other highest EEA,8,8,0,0.0000,4-8,1,0,0,nein,nein
 B81CK4ESI35472RHJ606,Landesbank Baden-Württemberg,Germany,Large highest EEA,2,2,0,0.0000,1-3,1,0,0,nein,nein
@@ -423,7 +423,7 @@ DIZES5CFO5K3I5R58746,Landesbank Hessen-Thüringen Girozentrale,Germany,Large hig
 DSNHHQ2B9X5N6OUJ1236,Norddeutsche Landesbank - Girozentrale -,Germany,Large highest EEA,11,10,1,0.0909,9+,2,16,22,ja,ja
 DZZ47B9A52ZJ6LT6VV95,Deutsche Pfandbriefbank AG,Germany,Large highest EEA,17,16,1,0.0588,9+,2,1,32,ja,ja
 EQYXK86SF381Q21S3020,Bank of America Europe Designated Activity Company,Ireland,Large highest EEA,13,13,0,0.0000,9+,1,0,0,nein,nein
-EV2XZWMLLXF2QRX0CD47,Kommuninvest - Grupp,Sweden,Large highest EEA,17,16,1,0.0588,9+,2,34,260,ja,ja
+EV2XZWMLLXF2QRX0CD47,Kommuninvest - Grupp,Sweden,Large highest EEA,17,16,1,0.0588,9+,2,37,260,ja,ja
 F0HUI1NY1AZMJMD8LP67,HSBC Continental Europe,France,Large highest EEA,23,11,12,0.5217,9+,6,8,86,ja,ja
 F3JS33DEI6XQ4ZBPTN86,Skandinaviska Enskilda Banken - gruppen,Sweden,Large highest EEA,29,18,11,0.3793,9+,2,2,28,ja,ja
 FR9695005MSX1OYEMGDF,Groupe BPCE,France,Large highest EEA,26,20,6,0.2308,9+,2,34,40,ja,ja
@@ -439,9 +439,9 @@ I6SS27Q1Q3385V753S50,Raiffeisenlandesbank Oberösterreich Aktiengesellschaft,Aus
 I6USJ58BDV2BO5KP3C31,"MONETA Money Bank, a.s.",Czech,Other highest EEA,10,8,2,0.2000,9+,3,0,1,ja,ja
 I7ETN0QQO2AHZZGHJ389,KOMMUNALBANKEN AS,Norway,Large highest EEA,6,6,0,0.0000,4-8,1,1,5,ja,nein
 J48C8PCSJVUBR8KCW529,BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI,Italy,Large subsidiaries,8,8,0,0.0000,4-8,1,0,0,nein,nein
-J4CP7MHCXR8DAQMKIL78,Banca Monte dei Paschi di Siena S.p.A.,Italy,Large highest EEA,19,18,1,0.0526,9+,2,24,80,ja,ja
-JLS56RAMYQZECFUF2G44,ING Belgie,Belgium,Large subsidiaries,4,4,0,0.0000,4-8,1,276,458,ja,nein
-JU1U6S0DG9YLT7N8ZV32,"Banco Comercial Português, SA",Portugal,Large highest EEA,14,14,0,0.0000,9+,1,42,109,ja,nein
+J4CP7MHCXR8DAQMKIL78,Banca Monte dei Paschi di Siena S.p.A.,Italy,Large highest EEA,19,18,1,0.0526,9+,2,24,81,ja,ja
+JLS56RAMYQZECFUF2G44,ING Belgie,Belgium,Large subsidiaries,4,4,0,0.0000,4-8,1,277,458,ja,nein
+JU1U6S0DG9YLT7N8ZV32,"Banco Comercial Português, SA",Portugal,Large highest EEA,14,14,0,0.0000,9+,1,44,109,ja,nein
 K8MS7FD7N5Z2WQ51AZ71,"Banco Bilbao Vizcaya Argentaria, S.A.",Spain,Large highest EEA,24,16,8,0.3333,9+,3,82,243,ja,ja
 KFUXYFTU2LHQFQZDQG45,Kereskedelmi és Hitelbank csoport,Hungary,Large subsidiaries,14,14,0,0.0000,9+,1,9,49,ja,nein
 KGCEPHLVVKVRZYO1T647,BNP Paribas Fortis,Belgium,Large subsidiaries,35,35,0,0.0000,9+,1,0,16,ja,nein
@@ -453,21 +453,21 @@ M312WZV08Y7LYUC71685,Swedbank - Grupp,Sweden,Large highest EEA,23,19,4,0.1739,9+
 M6AD1Y1KW32H8THQ6F76,Piraeus Financial Holdings,Greece,Large highest EEA,7,7,0,0.0000,4-8,1,9,19,ja,nein
 MAES062Z21O4RZ2U7M96,Danske Bank A/S,Denmark,Large highest EEA,20,18,2,0.1000,9+,2,155,266,ja,ja
 MKP1B7E76TN04CD85Z79,BANK OCHRONY ŚRODOWISKA SA,Poland,Other highest EEA,10,10,0,0.0000,9+,1,0,0,nein,nein
-MMYX0N4ZEZ13Z4XCG897,THE BANK OF NEW YORK MELLON,Belgium,Large highest EEA,12,12,0,0.0000,9+,1,1,15,ja,nein
+MMYX0N4ZEZ13Z4XCG897,THE BANK OF NEW YORK MELLON,Belgium,Large highest EEA,12,12,0,0.0000,9+,1,1,17,ja,nein
 N1FBEDJ5J41VKZLO2475,Citibank Europe plc,Ireland,Large highest EEA,20,16,4,0.2000,9+,3,6,44,ja,ja
 N4JDFKKH2FTD8RKFXO39,Crédit industriel et commercial - CIC,France,Large subsidiaries,11,11,0,0.0000,9+,1,2,20,ja,nein
 N747OI7JINV7RUUH6190,BPER Banca S.p.A.,Italy,Large highest EEA,16,16,0,0.0000,9+,1,0,64,ja,nein
-NHBDILHZTYCNBV5UYZ31,Svenska Handelsbanken - gruppen,Sweden,Large highest EEA,29,19,10,0.3448,9+,3,14,66,ja,ja
+NHBDILHZTYCNBV5UYZ31,Svenska Handelsbanken - gruppen,Sweden,Large highest EEA,29,19,10,0.3448,9+,3,12,66,ja,ja
 NICH5Q04ADUV9SN3Q390,BRED - Banque populaire,France,Large subsidiaries,7,7,0,0.0000,4-8,1,26,44,ja,nein
 NMH2KF074RKAGTH4CM63,BNP PARIBAS BANK POLSKA S.A,Poland,Large subsidiaries,19,18,1,0.0526,9+,2,6,38,ja,ja
 NNVPP80YIZGEY2314M97,ICCREA BANCA S.P.A. - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO (IN FORMA ABBREVIATA: ICCREA BANCA S.P.A.),Italy,Large highest EEA,19,18,1,0.0526,9+,2,0,10,ja,ja
-O2RNE8IBXP4R0TD8PU41,Société générale S.A.,France,Large highest EEA,17,16,1,0.0588,9+,2,435,971,ja,ja
+O2RNE8IBXP4R0TD8PU41,Société générale S.A.,France,Large highest EEA,17,16,1,0.0588,9+,2,435,970,ja,ja
 P4GTT6GF1W40CVIMFR43,Powszechna Kasa Oszczednosci Bank Polski S.A.,Poland,Large highest EEA,17,16,1,0.0588,9+,2,0,26,ja,ja
 PQOH26KWDF7CG10L6792,Erste Group Bank AG,Austria,Large highest EEA,8,8,0,0.0000,4-8,1,62,63,ja,nein
 PRNXTNXHBI0TSY1V8P17,Zagrebačka banka d.d.,Croatia,Large subsidiaries,15,15,0,0.0000,9+,1,4,52,ja,nein
 PSNL19R2RXX5U3QWHI44,MEDIOBANCA - BANCA DI CREDITO FINANZIARIO S.P.A.,Italy,Large subsidiaries,17,15,2,0.1176,9+,2,0,17,ja,ja
 PWEFG14QWWESISQ84C69,IKB Deutsche Industriebank Aktiengesellschaft,Germany,Other highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
-Q5BP2UEQ48R75BOTCB92,"Československá obchodní banka, a.s.",Czech,Large subsidiaries,9,8,1,0.1111,9+,2,0,0,nein,ja
+Q5BP2UEQ48R75BOTCB92,"Československá obchodní banka, a.s.",Czech,Large subsidiaries,9,8,1,0.1111,9+,2,2,7,ja,ja
 QS3ZEAHRBZY9228Z0111,Bank Julius Baer Europe S.A.,Luxembourg,Other highest EEA,4,4,0,0.0000,4-8,1,0,0,nein,nein
 R0MUWSFPU8MPRO8K5P83,BNP Paribas,France,Large highest EEA,22,20,2,0.0909,9+,2,62,196,ja,ja
 R1IO4YJ0O79SMWVCHB58,Banque centrale de compensation,France,Large highest EEA,4,4,0,0.0000,4-8,1,0,2,ja,nein

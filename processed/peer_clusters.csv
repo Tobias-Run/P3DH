@@ -39,24 +39,25 @@ gruppe,groesse,institute,kohaesion,traegerschaft,traeger,laender_gemeinsam,laend
 2,20,16,0.8376,unabhaengig,4,6,DE|FR|GB|IE|LU|NL,France,nein,N4JDFKKH2FTD8RKFXO39,CON,2025-06-30,Crédit industriel et commercial - CIC,France,Large subsidiaries,21,0.0000,nein
 2,20,16,0.8376,unabhaengig,4,6,DE|FR|GB|IE|LU|NL,France,nein,N4JDFKKH2FTD8RKFXO39,CON,2025-12-31,Crédit industriel et commercial - CIC,France,Large subsidiaries,30,0.0000,nein
 2,20,16,0.8376,unabhaengig,4,6,DE|FR|GB|IE|LU|NL,France,nein,NICH5Q04ADUV9SN3Q390,CON,2025-12-31,BRED - Banque populaire,France,Large subsidiaries,30,0.1123,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,529900SS7ZWCX82U3W60,IND,2025-12-31,DEUTSCHE BANK S.P.A.,Italy,Large subsidiaries,79,0.0000,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,549300L7YCATGO57ZE10,CON,2025-06-30,FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.),Italy,Large highest EEA,138,0.0000,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,549300L7YCATGO57ZE10,CON,2025-12-31,FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.),Italy,Large highest EEA,142,0.0000,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,7LVZJ6XRIE7VNZ4UBX81,CON,2025-06-30,BANCA MEDIOLANUM S.P.A.,Italy,Large highest EEA,17,0.0005,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,7LVZJ6XRIE7VNZ4UBX81,CON,2025-12-31,BANCA MEDIOLANUM S.P.A.,Italy,Large highest EEA,19,0.0005,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,8156003D79D064FB5360,IND,2025-12-31,CASSA LOMBARDA - S.P.A.,Italy,,20,0.0023,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,8156005420362AE59184,CON,2025-12-31,BANCA IFIS S.P.A. (OVVERO IFIS BANCA S.P.A. O IN FORMA ABBREVIATA IFIS S.P.A.),Italy,Other highest EEA,94,0.0013,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,81560064085A02B2B297,CON,2025-12-31,MEDIOCREDITO CENTRALE - BANCA DEL MEZZOGIORNO SPA,Italy,Other highest EEA,35,0.0000,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,815600AD83B2B6317788,CON,2025-06-30,CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI,Italy,Large highest EEA,31,0.0007,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,815600AD83B2B6317788,CON,2025-12-31,CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI,Italy,Large highest EEA,27,0.0023,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,815600B5C61A10BBB451,CON,2025-12-31,BANCA SISTEMA S.P.A.,Italy,Other highest EEA,20,0.0000,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,J48C8PCSJVUBR8KCW529,CON,2025-06-30,BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI,Italy,Large subsidiaries,27,0.1674,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,J4CP7MHCXR8DAQMKIL78,CON,2025-06-30,Banca Monte dei Paschi di Siena S.p.A.,Italy,Large highest EEA,29,0.0182,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,J4CP7MHCXR8DAQMKIL78,CON,2025-12-31,Banca Monte dei Paschi di Siena S.p.A.,Italy,Large highest EEA,36,0.0370,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,N747OI7JINV7RUUH6190,CON,2025-06-30,BPER Banca S.p.A.,Italy,Large highest EEA,168,0.0006,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,N747OI7JINV7RUUH6190,CON,2025-12-31,BPER Banca S.p.A.,Italy,Large highest EEA,38,0.0617,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,NNVPP80YIZGEY2314M97,CON,2025-06-30,ICCREA BANCA S.P.A. - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO (IN FORMA ABBREVIATA: ICCREA BANCA S.P.A.),Italy,Large highest EEA,22,0.0050,nein
-3,18,12,0.8330,unabhaengig,12,3,DE|FR|IT,Italy,nein,NNVPP80YIZGEY2314M97,CON,2025-12-31,ICCREA BANCA S.P.A. - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO (IN FORMA ABBREVIATA: ICCREA BANCA S.P.A.),Italy,Large highest EEA,28,0.0048,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,529900N2ZB1B52JB2F83,IND,2025-12-31,CASSA CENTRALE RAIFFEISEN DELL'ALTO ADIGE - RAIFFEISEN-LANDESBANK SUEDTIROL A.G.,Italy,Other highest EEA,20,0.0000,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,529900SS7ZWCX82U3W60,IND,2025-12-31,DEUTSCHE BANK S.P.A.,Italy,Large subsidiaries,79,0.0000,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,549300L7YCATGO57ZE10,CON,2025-06-30,FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.),Italy,Large highest EEA,138,0.0000,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,549300L7YCATGO57ZE10,CON,2025-12-31,FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.),Italy,Large highest EEA,142,0.0000,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,7LVZJ6XRIE7VNZ4UBX81,CON,2025-06-30,BANCA MEDIOLANUM S.P.A.,Italy,Large highest EEA,17,0.0005,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,7LVZJ6XRIE7VNZ4UBX81,CON,2025-12-31,BANCA MEDIOLANUM S.P.A.,Italy,Large highest EEA,19,0.0005,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,8156003D79D064FB5360,IND,2025-12-31,CASSA LOMBARDA - S.P.A.,Italy,,20,0.0023,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,8156005420362AE59184,CON,2025-12-31,BANCA IFIS S.P.A. (OVVERO IFIS BANCA S.P.A. O IN FORMA ABBREVIATA IFIS S.P.A.),Italy,Other highest EEA,94,0.0013,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,81560064085A02B2B297,CON,2025-12-31,MEDIOCREDITO CENTRALE - BANCA DEL MEZZOGIORNO SPA,Italy,Other highest EEA,35,0.0000,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,815600AD83B2B6317788,CON,2025-06-30,CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI,Italy,Large highest EEA,31,0.0007,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,815600AD83B2B6317788,CON,2025-12-31,CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI,Italy,Large highest EEA,27,0.0023,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,815600B5C61A10BBB451,CON,2025-12-31,BANCA SISTEMA S.P.A.,Italy,Other highest EEA,20,0.0000,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,J48C8PCSJVUBR8KCW529,CON,2025-06-30,BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI,Italy,Large subsidiaries,27,0.1674,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,J4CP7MHCXR8DAQMKIL78,CON,2025-06-30,Banca Monte dei Paschi di Siena S.p.A.,Italy,Large highest EEA,29,0.0182,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,J4CP7MHCXR8DAQMKIL78,CON,2025-12-31,Banca Monte dei Paschi di Siena S.p.A.,Italy,Large highest EEA,36,0.0370,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,N747OI7JINV7RUUH6190,CON,2025-06-30,BPER Banca S.p.A.,Italy,Large highest EEA,168,0.0006,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,N747OI7JINV7RUUH6190,CON,2025-12-31,BPER Banca S.p.A.,Italy,Large highest EEA,38,0.0617,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,NNVPP80YIZGEY2314M97,CON,2025-06-30,ICCREA BANCA S.P.A. - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO (IN FORMA ABBREVIATA: ICCREA BANCA S.P.A.),Italy,Large highest EEA,22,0.0050,nein
+3,19,13,0.8330,unabhaengig,13,3,DE|FR|IT,Italy,nein,NNVPP80YIZGEY2314M97,CON,2025-12-31,ICCREA BANCA S.P.A. - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO (IN FORMA ABBREVIATA: ICCREA BANCA S.P.A.),Italy,Large highest EEA,28,0.0048,nein
 4,14,8,0.9371,unabhaengig,7,12,AU|BE|CY|CZ|DE|FR|GB|IE|LU|NL,Poland,nein,259400DZXF7UJKK2AY35,CON,2025-06-30,mBank S.A.,Poland,Large subsidiaries,36,0.0000,nein
 4,14,8,0.9371,unabhaengig,7,12,AU|BE|CY|CZ|DE|FR|GB|IE|LU|NL,Poland,nein,259400DZXF7UJKK2AY35,CON,2025-12-31,mBank S.A.,Poland,Large subsidiaries,47,0.0000,nein
 4,14,8,0.9371,unabhaengig,7,12,AU|BE|CY|CZ|DE|FR|GB|IE|LU|NL,Poland,nein,259400LGXW3K0GDAG361,CON,2025-06-30,Santander Bank Polska S.A.,Poland,Large subsidiaries,176,0.0000,nein
@@ -95,60 +96,62 @@ gruppe,groesse,institute,kohaesion,traegerschaft,traeger,laender_gemeinsam,laend
 7,6,4,0.8919,unabhaengig,4,5,BE|DE|FR|GB|NL,Netherlands,nein,B64D6Y3LBJS4ANNPCU93,CON,2025-12-31,NIBC Bank N.V.,Netherlands,Other highest EEA,16,0.0050,nein
 7,6,4,0.8919,unabhaengig,4,5,BE|DE|FR|GB|NL,Netherlands,nein,BFXS5XCH7N0Y05NIXW11,CON,2025-06-30,ABN AMRO Bank N.V.,Netherlands,Large highest EEA,27,0.0348,nein
 7,6,4,0.8919,unabhaengig,4,5,BE|DE|FR|GB|NL,Netherlands,nein,BFXS5XCH7N0Y05NIXW11,CON,2025-12-31,ABN AMRO Bank N.V.,Netherlands,Large highest EEA,32,0.0216,nein
-8,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,3H0Q3U74FVFED2SHZT16,CON,2025-06-30,MBH bankcsoport,Hungary,Large highest EEA,110,0.0000,nein
-8,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,3H0Q3U74FVFED2SHZT16,CON,2025-12-31,MBH bankcsoport,Hungary,Large highest EEA,106,0.0000,nein
-8,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,549300XWJHRKLHU2PS28,CON,2025-12-31,ERSTE csoport,Hungary,Large subsidiaries,8,0.0000,nein
-8,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,KFUXYFTU2LHQFQZDQG45,CON,2025-12-31,Kereskedelmi és Hitelbank csoport,Hungary,Large subsidiaries,30,0.0000,nein
-8,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,Y28RT6GGYJ696PMW8T44,CON,2025-12-31,UniCredit csoport,Hungary,Large subsidiaries,104,0.0000,nein
-9,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,529900I1UZV70CZRAU55,CON,2025-06-30,Raiffeisenbank Austria d.d.,Croatia,Large subsidiaries,18,0.0008,nein
-9,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,529900I1UZV70CZRAU55,CON,2025-12-31,Raiffeisenbank Austria d.d.,Croatia,Large subsidiaries,19,0.0004,nein
-9,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,549300A2F46GR0UOM390,CON,2025-06-30,Erste&Steiermärkische Bank d.d.,Croatia,Large subsidiaries,106,0.0000,nein
-9,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,549300A2F46GR0UOM390,CON,2025-12-31,Erste&Steiermärkische Bank d.d.,Croatia,Large subsidiaries,109,0.0000,nein
-9,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,RG3IZJKPYQ4H6IQPIC08,IND,2025-12-31,Addiko Bank d.d.,Croatia,Large subsidiaries,69,0.0000,nein
-10,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,549300Q3OIWRHQUQM052,CON,2025-12-31,SpareBank 1 Sør-Norge,Norway,Large highest EEA,26,0.0000,nein
-10,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,549300SXM92LQ05OJQ76,CON,2025-12-31,Sparebank 1 Nord-Norge SPA,Norway,Other highest EEA,18,0.0000,nein
-10,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,5967007LIEEXZX5PU005,CON,2025-12-31,Sparebanken Møre SPA,Norway,Other highest EEA,17,0.0000,nein
-10,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,5967007LIEEXZX8UHK11,CON,2025-12-31,SPAREBANK 1 SOGN OG FJORDANE,Norway,Other highest EEA,29,0.0000,nein
-10,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,7V6Z97IO7R1SEAO84Q32,CON,2025-12-31,SpareBank 1 SMN,Norway,Other highest EEA,24,0.0000,nein
-11,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005220135,IND,2025-12-31,"Caja Rural de Granada, Sociedad Cooperativa de Crédito",Spain,Other highest EEA,19,0.0000,nein
-11,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005439549,IND,2025-12-31,"Caja Rural de Navarra, S. Coop. de Crédito",Spain,Other highest EEA,21,0.0000,nein
-11,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005484654,CON,2025-12-31,"Caja Rural de Albacete, Ciudad Real y Cuenca, Sociedad Cooperativa de Crédito",Spain,Other highest EEA,12,0.0000,nein
-11,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005552166,CON,2025-12-31,"Eurocaja Rural, Sociedad Cooperativa de Crédito",Spain,Other highest EEA,41,0.0000,nein
-11,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005881190,CON,2025-12-31,Banco de Crédito Social Cooperativo,Spain,Large highest EEA,28,0.0000,nein
-12,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,529900UIRB65OY6U4B21,IND,2025-12-31,Lombard Bank Malta plc,Malta,Other highest EEA,24,0.0000,nein
-12,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,549300TEJKOLFN65KR76,IND,2025-12-31,BNF Bank plc,Malta,Other highest EEA,19,0.0000,nein
-12,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,549300X34UUBDEUL1Z91,CON,2025-06-30,HSBC Bank Malta p.l.c.,Malta,Large subsidiaries,18,0.0078,nein
-12,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,549300X34UUBDEUL1Z91,CON,2025-12-31,HSBC Bank Malta p.l.c.,Malta,Large subsidiaries,20,0.0074,nein
-13,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,529900XSTAE561178282,CON,2025-06-30,Raiffeisenbankengruppe OÖ Verbund eGen,Austria,Large highest EEA,78,0.0000,nein
-13,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,529900XSTAE561178282,CON,2025-12-31,Raiffeisenbankengruppe OÖ Verbund eGen,Austria,Large highest EEA,79,0.0000,nein
-13,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,I6SS27Q1Q3385V753S50,IND,2025-06-30,Raiffeisenlandesbank Oberösterreich Aktiengesellschaft,Austria,Large subsidiaries,73,0.0000,nein
-13,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,I6SS27Q1Q3385V753S50,IND,2025-12-31,Raiffeisenlandesbank Oberösterreich Aktiengesellschaft,Austria,Large subsidiaries,76,0.0000,nein
-14,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,5493003BDYD5VPGUQS04,CON,2025-12-31,UniCredit Bank S.A.,Romania,Large subsidiaries,55,0.0000,nein
-14,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,5493008QRHH0XCLJ4238,CON,2025-12-31,BRD-Groupe Société Générale SA,Romania,Large subsidiaries,136,0.0000,nein
-14,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,549300RG3H390KEL8896,CON,2025-12-31,Banca Transilvania,Romania,Large highest EEA,84,0.0000,nein
-14,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,635400F6HLXKXNJJX605,IND,2025-12-31,EXIM BANCA ROMANEASCA S.A.,Romania,Large highest EEA,31,0.0000,nein
-15,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,7437003B5WFBOIEFY714,CON,2025-06-30,OP Osuuskunta,Finland,Large highest EEA,17,0.0149,nein
-15,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,7437003B5WFBOIEFY714,CON,2025-12-31,OP Osuuskunta,Finland,Large highest EEA,26,0.0133,nein
-15,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,743700FTBNXAUN57RH30,CON,2025-12-31,S-Pankki Oyj,Finland,Other highest EEA,18,0.0006,nein
-15,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,743700GC62JLHFBUND16,CON,2025-12-31,Aktia Bank Abp,Finland,Other highest EEA,28,0.0108,nein
-16,3,2,0.9791,konzern,1,200,AD|AE|AL|AM|AO|AR|AT|AU|AW|AZ,Netherlands,nein,3TK20IVIUJ8J3ZU0QE75,CON,2025-12-31,ING Bank N.V.,Netherlands,Large subsidiaries,203,0.0000,nein
-16,3,2,0.9791,konzern,1,200,AD|AE|AL|AM|AO|AR|AT|AU|AW|AZ,Netherlands,nein,549300NYKK9MWM7GGW15,CON,2025-06-30,ING Groep N.V.,Netherlands,Large highest EEA,207,0.0000,nein
-16,3,2,0.9791,konzern,1,200,AD|AE|AL|AM|AO|AR|AT|AU|AW|AZ,Netherlands,nein,549300NYKK9MWM7GGW15,CON,2025-12-31,ING Groep N.V.,Netherlands,Large highest EEA,203,0.0000,nein
-17,3,3,0.9146,unabhaengig,3,4,BG|GB|IT|US,Bulgaria,nein,529900EKPN8EYA3AX590,IND,2025-12-31,Texim Bank AD,Bulgaria,Other highest EEA,12,0.0000,nein
-17,3,3,0.9146,unabhaengig,3,4,BG|GB|IT|US,Bulgaria,nein,549300IRGNL8Q3O8Y413,IND,2025-12-31,Eurobank Bulgaria,Bulgaria,Large subsidiaries,17,0.0000,nein
-17,3,3,0.9146,unabhaengig,3,4,BG|GB|IT|US,Bulgaria,nein,549300UY81ESCZJ0GR95,CON,2025-06-30,First Investment Bank,Bulgaria,Large highest EEA,17,0.0000,nein
-18,3,2,0.9147,unabhaengig,2,20,AT|AU|BE|CH|DE|DK|ES|FI|FR|GB,Belgium,nein,54930060Q00W1SRIUI57,IND,2025-12-31,vdk bank,Belgium,Other highest EEA,32,0.0000,nein
-18,3,2,0.9147,unabhaengig,2,20,AT|AU|BE|CH|DE|DK|ES|FI|FR|GB,Belgium,nein,A5GWLFH3KM7YV2SFQL84,CON,2025-06-30,Belfius Bank,Belgium,Large highest EEA,38,0.0034,nein
-18,3,2,0.9147,unabhaengig,2,20,AT|AU|BE|CH|DE|DK|ES|FI|FR|GB,Belgium,nein,A5GWLFH3KM7YV2SFQL84,CON,2025-12-31,Belfius Bank,Belgium,Large highest EEA,39,0.0031,nein
-19,3,2,0.9921,konzern,1,87,AE|AF|AO|AT|AU|AW|BE|BF|BG|BR,Belgium,nein,5493008QOCP58OLEN998,CON,2025-06-30,Investeringsmaatschappij Argenta - Société d'investissements Argenta - Investierungsgesellschaft Arg,Belgium,Large highest EEA,87,0.0000,nein
-19,3,2,0.9921,konzern,1,87,AE|AF|AO|AT|AU|AW|BE|BF|BG|BR,Belgium,nein,5493009ML6YX83YHC820,CON,2025-06-30,Argenta Bank- en Verzekeringsgroep NV,Belgium,Large subsidiaries,87,0.0000,nein
-19,3,2,0.9921,konzern,1,87,AE|AF|AO|AT|AU|AW|BE|BF|BG|BR,Belgium,nein,5493009ML6YX83YHC820,CON,2025-12-31,Argenta Bank- en Verzekeringsgroep NV,Belgium,Large subsidiaries,100,0.0000,nein
-20,3,2,0.9094,unabhaengig,2,9,CN|DE|DK|GB|IE|NL|NO|PT|SE,Sweden,nein,549300TJREQ7GHIXWR36,IND,2025-06-30,Swedbank Hypotek AB,Sweden,Large subsidiaries,10,0.0001,nein
-20,3,2,0.9094,unabhaengig,2,9,CN|DE|DK|GB|IE|NL|NO|PT|SE,Sweden,nein,549300TJREQ7GHIXWR36,IND,2025-12-31,Swedbank Hypotek AB,Sweden,Large subsidiaries,10,0.0001,nein
-20,3,2,0.9094,unabhaengig,2,9,CN|DE|DK|GB|IE|NL|NO|PT|SE,Sweden,nein,549300UOX05QGUJJ5707,IND,2025-12-31,Stadshypotek AB,Sweden,Large subsidiaries,76,0.0000,nein
-21,3,2,0.9696,unabhaengig,2,9,BE|CZ|DE|ES|LU|NL|PT|RU|SK,Czech,nein,9KOGW2C2FCIOJQ7FF485,CON,2025-06-30,"Česká spořitelna, a.s.",Czech,Large subsidiaries,40,0.0000,nein
-21,3,2,0.9696,unabhaengig,2,9,BE|CZ|DE|ES|LU|NL|PT|RU|SK,Czech,nein,9KOGW2C2FCIOJQ7FF485,CON,2025-12-31,"Česká spořitelna, a.s.",Czech,Large subsidiaries,40,0.0000,nein
-21,3,2,0.9696,unabhaengig,2,9,BE|CZ|DE|ES|LU|NL|PT|RU|SK,Czech,nein,I6USJ58BDV2BO5KP3C31,CON,2025-12-31,"MONETA Money Bank, a.s.",Czech,Other highest EEA,14,0.0000,nein
+8,5,4,0.9272,unabhaengig,4,6,BE|CZ|DE|ES|LU|SK,Czech,nein,31570010000000004460,CON,2025-12-31,Raiffeisenbank a.s.,Czech,Large subsidiaries,22,0.0304,nein
+8,5,4,0.9272,unabhaengig,4,6,BE|CZ|DE|ES|LU|SK,Czech,nein,9KOGW2C2FCIOJQ7FF485,CON,2025-06-30,"Česká spořitelna, a.s.",Czech,Large subsidiaries,40,0.0000,nein
+8,5,4,0.9272,unabhaengig,4,6,BE|CZ|DE|ES|LU|SK,Czech,nein,9KOGW2C2FCIOJQ7FF485,CON,2025-12-31,"Česká spořitelna, a.s.",Czech,Large subsidiaries,40,0.0000,nein
+8,5,4,0.9272,unabhaengig,4,6,BE|CZ|DE|ES|LU|SK,Czech,nein,I6USJ58BDV2BO5KP3C31,CON,2025-12-31,"MONETA Money Bank, a.s.",Czech,Other highest EEA,14,0.0000,nein
+8,5,4,0.9272,unabhaengig,4,6,BE|CZ|DE|ES|LU|SK,Czech,nein,Q5BP2UEQ48R75BOTCB92,CON,2025-12-31,"Československá obchodní banka, a.s.",Czech,Large subsidiaries,128,0.0000,nein
+9,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,3H0Q3U74FVFED2SHZT16,CON,2025-06-30,MBH bankcsoport,Hungary,Large highest EEA,110,0.0000,nein
+9,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,3H0Q3U74FVFED2SHZT16,CON,2025-12-31,MBH bankcsoport,Hungary,Large highest EEA,106,0.0000,nein
+9,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,549300XWJHRKLHU2PS28,CON,2025-12-31,ERSTE csoport,Hungary,Large subsidiaries,8,0.0000,nein
+9,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,KFUXYFTU2LHQFQZDQG45,CON,2025-12-31,Kereskedelmi és Hitelbank csoport,Hungary,Large subsidiaries,30,0.0000,nein
+9,5,4,0.9751,unabhaengig,4,8,CZ|DE|GB|HR|HU|PL|RO|SK,Hungary,nein,Y28RT6GGYJ696PMW8T44,CON,2025-12-31,UniCredit csoport,Hungary,Large subsidiaries,104,0.0000,nein
+10,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,529900I1UZV70CZRAU55,CON,2025-06-30,Raiffeisenbank Austria d.d.,Croatia,Large subsidiaries,18,0.0008,nein
+10,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,529900I1UZV70CZRAU55,CON,2025-12-31,Raiffeisenbank Austria d.d.,Croatia,Large subsidiaries,19,0.0004,nein
+10,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,549300A2F46GR0UOM390,CON,2025-06-30,Erste&Steiermärkische Bank d.d.,Croatia,Large subsidiaries,106,0.0000,nein
+10,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,549300A2F46GR0UOM390,CON,2025-12-31,Erste&Steiermärkische Bank d.d.,Croatia,Large subsidiaries,109,0.0000,nein
+10,5,3,0.9231,unabhaengig,3,16,AT|AU|BE|BG|CZ|DE|FR|GB|HR|HU,Croatia,nein,RG3IZJKPYQ4H6IQPIC08,IND,2025-12-31,Addiko Bank d.d.,Croatia,Large subsidiaries,69,0.0000,nein
+11,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,549300Q3OIWRHQUQM052,CON,2025-12-31,SpareBank 1 Sør-Norge,Norway,Large highest EEA,26,0.0000,nein
+11,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,549300SXM92LQ05OJQ76,CON,2025-12-31,Sparebank 1 Nord-Norge SPA,Norway,Other highest EEA,18,0.0000,nein
+11,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,5967007LIEEXZX5PU005,CON,2025-12-31,Sparebanken Møre SPA,Norway,Other highest EEA,17,0.0000,nein
+11,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,5967007LIEEXZX8UHK11,CON,2025-12-31,SPAREBANK 1 SOGN OG FJORDANE,Norway,Other highest EEA,29,0.0000,nein
+11,5,5,0.9784,unabhaengig,5,10,AU|DE|DK|ES|GB|IS|NO|PL|SE|US,Norway,nein,7V6Z97IO7R1SEAO84Q32,CON,2025-12-31,SpareBank 1 SMN,Norway,Other highest EEA,24,0.0000,nein
+12,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005220135,IND,2025-12-31,"Caja Rural de Granada, Sociedad Cooperativa de Crédito",Spain,Other highest EEA,19,0.0000,nein
+12,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005439549,IND,2025-12-31,"Caja Rural de Navarra, S. Coop. de Crédito",Spain,Other highest EEA,21,0.0000,nein
+12,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005484654,CON,2025-12-31,"Caja Rural de Albacete, Ciudad Real y Cuenca, Sociedad Cooperativa de Crédito",Spain,Other highest EEA,12,0.0000,nein
+12,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005552166,CON,2025-12-31,"Eurocaja Rural, Sociedad Cooperativa de Crédito",Spain,Other highest EEA,41,0.0000,nein
+12,5,5,0.9570,unabhaengig,5,10,BE|DE|ES|FR|GB|IE|LU|NL|RO|SE,Spain,nein,95980020140005881190,CON,2025-12-31,Banco de Crédito Social Cooperativo,Spain,Large highest EEA,28,0.0000,nein
+13,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,529900UIRB65OY6U4B21,IND,2025-12-31,Lombard Bank Malta plc,Malta,Other highest EEA,24,0.0000,nein
+13,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,549300TEJKOLFN65KR76,IND,2025-12-31,BNF Bank plc,Malta,Other highest EEA,19,0.0000,nein
+13,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,549300X34UUBDEUL1Z91,CON,2025-06-30,HSBC Bank Malta p.l.c.,Malta,Large subsidiaries,18,0.0078,nein
+13,4,3,0.9502,unabhaengig,3,6,DE|FR|LU|MT|NL|NO,Malta,nein,549300X34UUBDEUL1Z91,CON,2025-12-31,HSBC Bank Malta p.l.c.,Malta,Large subsidiaries,20,0.0074,nein
+14,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,529900XSTAE561178282,CON,2025-06-30,Raiffeisenbankengruppe OÖ Verbund eGen,Austria,Large highest EEA,78,0.0000,nein
+14,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,529900XSTAE561178282,CON,2025-12-31,Raiffeisenbankengruppe OÖ Verbund eGen,Austria,Large highest EEA,79,0.0000,nein
+14,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,I6SS27Q1Q3385V753S50,IND,2025-06-30,Raiffeisenlandesbank Oberösterreich Aktiengesellschaft,Austria,Large subsidiaries,73,0.0000,nein
+14,4,2,0.9602,konzern,1,72,AE|AL|AR|AT|AU|BA|BE|BG|BR|BS,Austria,nein,I6SS27Q1Q3385V753S50,IND,2025-12-31,Raiffeisenlandesbank Oberösterreich Aktiengesellschaft,Austria,Large subsidiaries,76,0.0000,nein
+15,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,5493003BDYD5VPGUQS04,CON,2025-12-31,UniCredit Bank S.A.,Romania,Large subsidiaries,55,0.0000,nein
+15,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,5493008QRHH0XCLJ4238,CON,2025-12-31,BRD-Groupe Société Générale SA,Romania,Large subsidiaries,136,0.0000,nein
+15,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,549300RG3H390KEL8896,CON,2025-12-31,Banca Transilvania,Romania,Large highest EEA,84,0.0000,nein
+15,4,4,0.9013,unabhaengig,4,29,AT|AU|BE|BG|CA|CH|CY|CZ|DE|ES,Romania,nein,635400F6HLXKXNJJX605,IND,2025-12-31,EXIM BANCA ROMANEASCA S.A.,Romania,Large highest EEA,31,0.0000,nein
+16,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,7437003B5WFBOIEFY714,CON,2025-06-30,OP Osuuskunta,Finland,Large highest EEA,17,0.0149,nein
+16,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,7437003B5WFBOIEFY714,CON,2025-12-31,OP Osuuskunta,Finland,Large highest EEA,26,0.0133,nein
+16,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,743700FTBNXAUN57RH30,CON,2025-12-31,S-Pankki Oyj,Finland,Other highest EEA,18,0.0006,nein
+16,4,3,0.9101,unabhaengig,3,9,BE|DE|DK|EE|FI|FR|NL|NO|SE,Finland,nein,743700GC62JLHFBUND16,CON,2025-12-31,Aktia Bank Abp,Finland,Other highest EEA,28,0.0108,nein
+17,3,2,0.9791,konzern,1,200,AD|AE|AL|AM|AO|AR|AT|AU|AW|AZ,Netherlands,nein,3TK20IVIUJ8J3ZU0QE75,CON,2025-12-31,ING Bank N.V.,Netherlands,Large subsidiaries,203,0.0000,nein
+17,3,2,0.9791,konzern,1,200,AD|AE|AL|AM|AO|AR|AT|AU|AW|AZ,Netherlands,nein,549300NYKK9MWM7GGW15,CON,2025-06-30,ING Groep N.V.,Netherlands,Large highest EEA,207,0.0000,nein
+17,3,2,0.9791,konzern,1,200,AD|AE|AL|AM|AO|AR|AT|AU|AW|AZ,Netherlands,nein,549300NYKK9MWM7GGW15,CON,2025-12-31,ING Groep N.V.,Netherlands,Large highest EEA,203,0.0000,nein
+18,3,3,0.9146,unabhaengig,3,4,BG|GB|IT|US,Bulgaria,nein,529900EKPN8EYA3AX590,IND,2025-12-31,Texim Bank AD,Bulgaria,Other highest EEA,12,0.0000,nein
+18,3,3,0.9146,unabhaengig,3,4,BG|GB|IT|US,Bulgaria,nein,549300IRGNL8Q3O8Y413,IND,2025-12-31,Eurobank Bulgaria,Bulgaria,Large subsidiaries,17,0.0000,nein
+18,3,3,0.9146,unabhaengig,3,4,BG|GB|IT|US,Bulgaria,nein,549300UY81ESCZJ0GR95,CON,2025-06-30,First Investment Bank,Bulgaria,Large highest EEA,17,0.0000,nein
+19,3,2,0.9147,unabhaengig,2,20,AT|AU|BE|CH|DE|DK|ES|FI|FR|GB,Belgium,nein,54930060Q00W1SRIUI57,IND,2025-12-31,vdk bank,Belgium,Other highest EEA,32,0.0000,nein
+19,3,2,0.9147,unabhaengig,2,20,AT|AU|BE|CH|DE|DK|ES|FI|FR|GB,Belgium,nein,A5GWLFH3KM7YV2SFQL84,CON,2025-06-30,Belfius Bank,Belgium,Large highest EEA,38,0.0034,nein
+19,3,2,0.9147,unabhaengig,2,20,AT|AU|BE|CH|DE|DK|ES|FI|FR|GB,Belgium,nein,A5GWLFH3KM7YV2SFQL84,CON,2025-12-31,Belfius Bank,Belgium,Large highest EEA,39,0.0031,nein
+20,3,2,0.9921,konzern,1,87,AE|AF|AO|AT|AU|AW|BE|BF|BG|BR,Belgium,nein,5493008QOCP58OLEN998,CON,2025-06-30,Investeringsmaatschappij Argenta - Société d'investissements Argenta - Investierungsgesellschaft Arg,Belgium,Large highest EEA,87,0.0000,nein
+20,3,2,0.9921,konzern,1,87,AE|AF|AO|AT|AU|AW|BE|BF|BG|BR,Belgium,nein,5493009ML6YX83YHC820,CON,2025-06-30,Argenta Bank- en Verzekeringsgroep NV,Belgium,Large subsidiaries,87,0.0000,nein
+20,3,2,0.9921,konzern,1,87,AE|AF|AO|AT|AU|AW|BE|BF|BG|BR,Belgium,nein,5493009ML6YX83YHC820,CON,2025-12-31,Argenta Bank- en Verzekeringsgroep NV,Belgium,Large subsidiaries,100,0.0000,nein
+21,3,2,0.9094,unabhaengig,2,9,CN|DE|DK|GB|IE|NL|NO|PT|SE,Sweden,nein,549300TJREQ7GHIXWR36,IND,2025-06-30,Swedbank Hypotek AB,Sweden,Large subsidiaries,10,0.0001,nein
+21,3,2,0.9094,unabhaengig,2,9,CN|DE|DK|GB|IE|NL|NO|PT|SE,Sweden,nein,549300TJREQ7GHIXWR36,IND,2025-12-31,Swedbank Hypotek AB,Sweden,Large subsidiaries,10,0.0001,nein
+21,3,2,0.9094,unabhaengig,2,9,CN|DE|DK|GB|IE|NL|NO|PT|SE,Sweden,nein,549300UOX05QGUJJ5707,IND,2025-12-31,Stadshypotek AB,Sweden,Large subsidiaries,76,0.0000,nein
 22,2,2,0.9775,unabhaengig,2,7,CY|FR|GB|GR|IE|NL|RO,Greece,nein,213800DBQIB6VBNU5C64,CON,2025-12-31,Alpha Bank S.A.,Greece,Large highest EEA,7,0.0267,nein
 22,2,2,0.9775,unabhaengig,2,7,CY|FR|GB|GR|IE|NL|RO,Greece,nein,M6AD1Y1KW32H8THQ6F76,CON,2025-06-30,Piraeus Financial Holdings,Greece,Large highest EEA,25,0.0064,nein
 23,2,2,0.9996,konzern,1,69,AE|AL|AT|AU|AZ|BA|BD|BE|BG|BR,Luxembourg|Slovenia,ja,22210058UCKT3BJTCN24,CON,2025-12-31,OTP Luxembourg S.à r.l.,Luxembourg,Large subsidiaries,69,0.0000,nein

@@ -1,10 +1,10 @@
 attribut,attribut_label,regressor,n_institute,n_laender,varianz_gesamt,varianz_zwischen,anteil_zwischen,r,r_quadrat,anteil_des_erreichbaren
-country_hhi,Konzentration der Länderverteilung (HHI),log10_bip,242,30,0.095280,0.027484,0.2885,-0.0475,0.0023,0.0078
-country_hhi,Konzentration der Länderverteilung (HHI),log10_exposure_je_bip,242,30,0.095280,0.027484,0.2885,-0.2343,0.0549,0.1904
-country_hhi,Konzentration der Länderverteilung (HHI),log10_exposure_land,242,30,0.095280,0.027484,0.2885,-0.1297,0.0168,0.0583
-domestic_share,Anteil des Heimatlands am Exposure,log10_bip,242,30,0.106436,0.033140,0.3114,+0.0257,0.0007,0.0021
-domestic_share,Anteil des Heimatlands am Exposure,log10_exposure_je_bip,242,30,0.106436,0.033140,0.3114,-0.2068,0.0428,0.1374
-domestic_share,Anteil des Heimatlands am Exposure,log10_exposure_land,242,30,0.106436,0.033140,0.3114,-0.0618,0.0038,0.0123
-n_countries,Zahl der Länder mit Exposure,log10_bip,242,30,2372.979322,335.790834,0.1415,+0.1454,0.0212,0.1495
-n_countries,Zahl der Länder mit Exposure,log10_exposure_je_bip,242,30,2372.979322,335.790834,0.1415,+0.0299,0.0009,0.0063
-n_countries,Zahl der Länder mit Exposure,log10_exposure_land,242,30,2372.979322,335.790834,0.1415,+0.1252,0.0157,0.1108
+country_hhi,Konzentration der Länderverteilung (HHI),log10_bip,246,30,0.094400,0.027422,0.2905,-0.0484,0.0023,0.0081
+country_hhi,Konzentration der Länderverteilung (HHI),log10_exposure_je_bip,246,30,0.094400,0.027422,0.2905,-0.2469,0.0610,0.2099
+country_hhi,Konzentration der Länderverteilung (HHI),log10_exposure_land,246,30,0.094400,0.027422,0.2905,-0.1358,0.0184,0.0635
+domestic_share,Anteil des Heimatlands am Exposure,log10_bip,246,30,0.105332,0.032946,0.3128,+0.0247,0.0006,0.0020
+domestic_share,Anteil des Heimatlands am Exposure,log10_exposure_je_bip,246,30,0.105332,0.032946,0.3128,-0.2159,0.0466,0.1490
+domestic_share,Anteil des Heimatlands am Exposure,log10_exposure_land,246,30,0.105332,0.032946,0.3128,-0.0665,0.0044,0.0141
+n_countries,Zahl der Länder mit Exposure,log10_bip,246,30,2370.251768,322.285351,0.1360,+0.1399,0.0196,0.1439
+n_countries,Zahl der Länder mit Exposure,log10_exposure_je_bip,246,30,2370.251768,322.285351,0.1360,+0.0297,0.0009,0.0065
+n_countries,Zahl der Länder mit Exposure,log10_exposure_land,246,30,2370.251768,322.285351,0.1360,+0.1208,0.0146,0.1073
