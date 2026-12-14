@@ -722,7 +722,7 @@ const DE = {
   "Loading data…": "Lade Daten…",
   "Loading report…": "Lade Report…",
   "Loading {0} report(s)…": "Lade {0} Report(s)…",
-  "Search: metric, template, title…": "Suchen: Kennzahl, Template, Titel…",
+  "Metric, template, title, module…": "Kennzahl, Template, Titel, Modul…",
   "varies by template": "je Template verschieden",
   "Reference date": "Stichtag",
   "Currency": "Währung",
@@ -2541,6 +2541,34 @@ function similarBlock(rep){
    sind Teilblätter desselben Templates. Unbekanntes landet im Auffangblock,
    nichts verschwindet. */
 const baseTid=t=>t.replace(/\.[A-Z]$/,'');
+// EBA Pillar 3 module aliases from the filing indicators of the seven
+// structured modules (RF 4.1/4.2). Keep separate from editorial themes.
+// A module owns the base template, including all its lettered sheets.
+const MODULE_BY_TEMPLATE=new Map();
+for(const [name,ids] of Object.entries({
+  CODIS: '00.02 01.00 02.00 03.00 04.00 05.00 06.00 07.00 08.00 09.01 09.02 09.03 09.04 09.05 10.00 11.00 12.00 13.00 18.01 18.02 18.03 18.04 19.01 19.02 19.03 23.00 24.00 25.00 26.00 26.01 27.01 27.02 28.00 29.00 29.01 29.02 60.00 61.00 62.01 62.02 63.01 63.02 64.01 64.02 64.03 65.00 66.01 66.02 67.01 67.02 70.00 71.00 72.00 73.00 74.00',
+  ESGDIS: '00.03 41.00 42.00 43.00 44.00 45.00 46.00 47.00 48.00 49.01 49.02 49.03 50.00',
+  FINDIS: '00.01 20.01 20.02 20.03 21.01 21.02 22.01 22.02 80.00 81.00 82.00 83.01 84.01 85.00 86.00 87.00',
+  GSIIDIS: '00.06 100.00 101.00 102.00 103.00 104.00 105.00 106.00 107.00 108.00 109.00 110.00 111.00 112.00 113.00',
+  IRRBBDIS: '00.04 68.00',
+  MRELTLACDIS: '00.05 90.01 91.00 93.00 95.00 96.00 97.00 98.00',
+  REMDIS: '30.01 30.02 30.03 30.04 30.05',
+})) for(const id of ids.split(' ')) MODULE_BY_TEMPLATE.set(id,name);
+
+function reportSearch(query,tids){
+  const words=query.trim().toLowerCase().split(/\s+/);
+  const names=new Set(MODULE_BY_TEMPLATE.values());
+  const modules=words.map(w=>w.toUpperCase()).filter(w=>names.has(w));
+  const term=words.filter(w=>!names.has(w.toUpperCase())).join(' ');
+  const exact=tids.find(id=>id.toLowerCase()===term && /[.][A-Z]$/.test(id));
+  return tid=>{
+    if(modules.length && !modules.includes(MODULE_BY_TEMPLATE.get(baseTid(tid)))) return false;
+    if(exact) return tid===exact;
+    return !term || tid.toLowerCase().includes(term) ||
+      (TITLES.get(dpmCode(tid))||'').toLowerCase().includes(term);
+  };
+}
+
 const themeOf=t=>THEME_OF.get(baseTid(t))||'__rest';
 const THEME_REST={id:'__rest', label:'Unassigned'};
 function themeBar(withData, declared){
@@ -2589,7 +2617,7 @@ async function renderReport(rep){
     <div id="ovSection"></div>
     <div id="tsSection"${entityReports(rep).length>=2?' class="ts-slot" aria-busy="true"><div class="status" role="status">'+esc(LANG==='de'?'Zeitreihe wird geladen…':'Loading time series…')+'</div>':'>'}</div>
     ${coverageBlock(rep)}
-    <div class="tfilter"><input id="tfilter" placeholder="${esc(tr('Search: metric, template, title…'))}">${controlsHTML()}</div>
+    <div class="tfilter"><input id="tfilter" title="${[...new Set(MODULE_BY_TEMPLATE.values())].join(' · ')}" placeholder="${esc(tr('Metric, template, title, module…'))}">${controlsHTML()}</div>
     <div id="tcontainer"></div>`;
   // Werte sofort aus dem eigenen Shard; die Peer-Einordnung braucht die anderen
   // Reports und kommt nach, sobald benchmark.json da ist.
@@ -2658,12 +2686,9 @@ async function renderReport(rep){
   for(const t of Object.keys(rep.coverage||{}))
     declared.set(themeOf(t), (declared.get(themeOf(t))||0)+1);
   const draw=()=>{
-    const f=(document.getElementById('tfilter').value||'').toLowerCase();
+    const f=(document.getElementById('tfilter').value||'').trim().toLowerCase();
     const c=document.getElementById('tcontainer');
-    // Exact source IDs open just that part, including KPI deep links.
-    const exact=tids.find(id=>id.toLowerCase()===f && /[.][A-Z]$/.test(id));
-    const hit=tid=>exact ? tid===exact : !f || tid.toLowerCase().includes(f) ||
-                   (TITLES.get(dpmCode(tid))||'').toLowerCase().includes(f);
+    const hit=reportSearch(f,tids);
     const all=new Map(), hits=new Map();
     const push=(m,id,t)=>{ (m.get(id)||m.set(id,[]).get(id)).push(t); };
     for(const tid of tids){ push(all,themeOf(tid),tid); if(hit(tid)) push(hits,themeOf(tid),tid); }
