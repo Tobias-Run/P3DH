@@ -57,3 +57,25 @@ assert.equal(plan(),null);
         result = subprocess.run(["node", "-e", base + logic + checks], capture_output=True,
                                 text=True, timeout=5)
         self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_module_aliases(self):
+        html = (Path(__file__).resolve().parents[1] / "processed/zweig_a/viewer_json.html").read_text()
+        search = html[html.index("const baseTid="):html.index("const themeOf=")]
+        checks = """
+const assert=require('node:assert/strict');
+const TITLES=new Map([['80.00.A','EU CQ1: Credit quality'],['61.00','EU KM1']]);
+const dpmCode=x=>x;
+const ids=['80.00.A','80.00.B','21.01.D','61.00','00.02','30.01','68.00','100.00','41.00','91.00.A','99.00'];
+const hits=q=>ids.filter(reportSearch(q,ids));
+assert.deepEqual(hits('  FiNDis '), ids.slice(0,3));
+assert.deepEqual(hits('CODIS'), ['61.00','00.02']);
+assert.deepEqual(hits('findis CQ1'), ['80.00.A']);
+assert.deepEqual(hits('findis 80.00.b'), ['80.00.B']);
+assert.deepEqual(hits('CODIS CQ1'), []);
+assert.deepEqual(hits('KM1'), ['61.00']);
+assert.deepEqual(hits('99.00'), ['99.00']);
+assert.deepEqual(hits('REMDIS IRRBBDIS GSIIDIS ESGDIS MRELTLACDIS'),ids.slice(5,10));
+"""
+        result = subprocess.run(["node", "-e", search + checks], capture_output=True,
+                                text=True, timeout=5)
+        self.assertEqual(result.returncode, 0, result.stderr)
