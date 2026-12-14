@@ -273,6 +273,16 @@
   details.theme[open]>summary{border-bottom:1px solid var(--line)}
   .thcount{font-weight:400;font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
   .thbar{flex:0 0 56px}
+  .gridscroll{max-width:100%;overflow:auto;max-height:75vh}
+  .joined .rl{position:sticky;left:0;min-width:min(10rem,30vw);text-align:left;
+              background:var(--card);overflow-wrap:anywhere;z-index:1}
+  .joined thead .rl{background:var(--thead);z-index:3}
+  .joined thead th:not(.rl){min-width:6.5rem;overflow-wrap:anywhere}
+  .parts{color:var(--muted);font-size:var(--f0);margin:.35rem 0}
+  .partlinks:not([hidden]){display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;margin:.5rem 0}
+  .partlinks button{min-width:2.4rem;min-height:2.4rem;font:inherit;padding:.35rem .6rem;color:var(--ink);background:var(--card);
+                    border:1px solid var(--line);border-radius:5px;cursor:pointer}
+  .partlinks button:hover{background:var(--hover)}
   .tbody{padding:0 .7rem .2rem}
   .tbody section{margin:.9rem 0 1rem}
   .status{padding:2rem;color:var(--muted)}
@@ -1583,7 +1593,8 @@ function redrawBody(body, list, rep){
   const focused=body.contains(active)
     ? active.closest('section[data-template]')?.dataset.template : null;
   const coordinate=active.matches('.kpi-source') ? {row:active.dataset.row,col:active.dataset.col} : false;
-  body.innerHTML=list.map(tid=>renderTemplate(tid, rep.templates.get(tid), rep)).join('');
+  body.innerHTML=renderGroups(list,rep);
+  fitColumns(body);
   if(focused) focusTemplateTarget(body,focused,coordinate);
 }
 
@@ -1849,7 +1860,91 @@ function coverageState(rep, tid){
   return COV()[s] ? s : 'unknown';
 }
 
-function renderTemplate(tid, cells, rep){
+// #141: identifiers are local to a filing. Only the navigation drops the suffix.
+function templateGroups(ids){
+  const groups=new Map();
+  for(const id of ids){
+    const key=/^\d{2}\.\d{2}\.[A-Z]$/.test(id) ? baseTid(id) : id;
+    if(!groups.has(key)) groups.set(key,[]);
+    groups.get(key).push(id);
+  }
+  return groups;
+}
+
+// A fixed grid needs explicit published row and column codes. Never infer
+// positions from order, local coordinates, wording alone or equal values.
+function gridPlan(ids,rep){
+  const rows=new Map(), cols=new Map(), slots=new Map(), types=new Map();
+  const sources=new Map();
+  let max=0;
+  const currency=curOf(rep,ids[0]);
+  const {rate}=fxOf(rep,ids[0]);
+  for(const id of ids){
+    const code=dpmCode(id), cells=rep.templates.get(id);
+    if(!cells?.length || AXIS.has(code) || curOf(rep,id)!==currency) return null;
+    const localRows=new Map(), localCols=new Map();
+    for(const {row,col,val,dim} of cells){
+      if(dim || ambigAt(id,row,col) || bridgeAt(id,row,col)) return null;
+      const meta=CB.get(code+'|'+row+'|'+col);
+      if(!meta?.dt) return null;
+      const r=/^(\d+)[.]?\s+(.+)$/.exec(meta.rl);
+      const c=/^([a-z]+)[.]?\s+(.+)$/.exec(meta.cl);
+      if(!r || !c) return null;
+      const y=r[1], x=c[1], key=y+'|'+x;
+      if(slots.has(key)) return null;
+      for(const [map,k,v] of [[rows,y,r[2]],[cols,x,c[2]],[types,x,meta.dt],
+                              [localRows,row,y],[localCols,col,x]]){
+        if(map.has(k) && map.get(k)!==v) return null;
+        map.set(k,v);
+      }
+      slots.set(key,{id,row,col});
+      sources.set(id+'|'+row+'|'+col,key);
+      if(meta.dt==='monetary' && Number.isFinite(Number(val))) max=Math.max(max,Math.abs(Number(val))*rate);
+    }
+    if(new Set(localRows.values()).size!==localRows.size ||
+       new Set(localCols.values()).size!==localCols.size) return null;
+  }
+  // Do not invent a sparse cross product of unrelated blocks.
+  if(rows.size*cols.size!==slots.size || new Set([...rows.keys()].map(Number)).size!==rows.size) return null;
+  return {rows,cols,sources,unit:max?pickUnit(max):1,html:new Map(),status:[],notes:[]};
+}
+
+function renderGroup(key,ids,rep){
+  if(ids.length===1) return renderTemplate(ids[0],rep.templates.get(ids[0]),rep);
+  const titles=new Set(ids.map(id=>TITLES.get(dpmCode(id))));
+  const title=titles.size===1 ? [...titles][0] : '';
+  const heading=esc(key)+(title?' — '+esc(title):'');
+  const plan=title ? gridPlan(ids,rep) : null;
+  if(!plan){
+    const links=ids.map(id=>`<button type="button" data-part="${esc(id)}">${esc(id)}</button>`).join('');
+    return `<article data-group="${esc(key)}"><h3>${heading}</h3><div class="partlinks">${links}</div>`+
+      ids.map(id=>renderTemplate(id,rep.templates.get(id),rep,null,!!title)).join('')+'</article>';
+  }
+  // Reuse formatting, peer statistics, flags and provenance at the source coordinates.
+  for(const id of ids) renderTemplate(id,rep.templates.get(id),rep,plan);
+  const cols=[...plan.cols.keys()].sort((a,b)=>a.length-b.length || a.localeCompare(b));
+  const rows=[...plan.rows.keys()].sort((a,b)=>Number(a)-Number(b));
+  const headers=cols.map(x=>`<th scope="col">${x}<br><span class="cl">${esc(plan.cols.get(x))}</span></th>`).join('');
+  const body=rows.map(y=>`<tr><th scope="row" class="rl">${y} ${esc(plan.rows.get(y))}</th>`+
+    cols.map(x=>plan.html.get(y+'|'+x)).join('')+'</tr>').join('');
+  const links=cols.map((x,i)=>`<button type="button" data-column="${i+1}" title="${esc(plan.cols.get(x)).replaceAll('"','&quot;')}">${x}</button>`).join('');
+  return `<section class="joined" data-group="${esc(key)}"><h3 tabindex="-1">${heading}${plan.scale}</h3>
+    <div class="parts">${plan.status.join(' · ')}</div>${plan.notes.join('')}
+    <div class="partlinks columns" hidden>${LANG==='de'?'Spalte':'Column'} ${links}</div>
+    <div class="gridscroll" tabindex="0" role="region" aria-label="${esc(key)}"><table><thead><tr>
+    <th class="rl">${tr('Row')}</th>${headers}</tr></thead><tbody>${body}</tbody></table></div></section>`;
+}
+function renderGroups(list,rep){
+  return [...templateGroups(list)].map(([key,ids])=>renderGroup(key,ids,rep)).join('');
+}
+window.addEventListener('resize',()=>fitColumns(document));
+function fitColumns(body){
+  for(const box of body.querySelectorAll('.joined .gridscroll')){
+    box.previousElementSibling.hidden=box.scrollWidth<=box.clientWidth+1;
+  }
+}
+
+function renderTemplate(tid, cells, rep, plan=null, sharedTitle=false){
   const tcode=dpmCode(tid);
   const title=TITLES.get(tcode)||'';
   const state = coverageState(rep, tid);
@@ -1920,7 +2015,7 @@ function renderTemplate(tid, cells, rep){
   let maxAbs=0;
   for(const c of cellList) if(dtOf(c.row,c.col)==='monetary'){
     const n=Math.abs(Number(c.val))*rate; if(n>maxAbs) maxAbs=n; }
-  const unit=maxAbs>0?pickUnit(maxAbs):1;
+  const unit=plan?.unit ?? (maxAbs>0?pickUnit(maxAbs):1);
   const conv=EUR&&cur==='EUR'&&curOf(rep,tid)!=='EUR';
   const note=unit>1?`<span class="scalenote">${tr('Amounts in')} ${unitLabel(unit)} ${esc(cur)}${conv?' · '+tr('ECB rate'):''}</span>`
              :(conv?`<span class="scalenote">EUR · ${tr('ECB rate')}</span>`:'');
@@ -1954,7 +2049,12 @@ function renderTemplate(tid, cells, rep){
   const sourceNote=source ? `<p class="source-note">${esc(marked.size
     ? tr('Source cells for {0}: {1} highlighted.',sourceName,marked.size)
     : tr('No matching source cell for {0} in this view.',sourceName))}</p>` : '';
-  let h=`<section data-template="${esc(tid)}"><h3 tabindex="-1">${esc(tid)} — ${esc(title)||'?'} ${coverageNote}${note}</h3>${dimBar}${axisNote}${ambigNote}${flagNote}${sourceNote}<table><thead><tr><th class="rh">${axisMap?'Code':tr('Row')}</th><th class="rl"></th>`;
+  if(plan){
+    plan.scale=note;
+    plan.status.push(esc(tid)+' '+coverageNote);
+    if(flagNote || sourceNote) plan.notes.push(esc(tid)+flagNote+sourceNote);
+  }
+  let h=`<section data-template="${esc(tid)}"><h3 tabindex="-1">${esc(tid)}${sharedTitle?'':' — '+(esc(title)||'?')} ${coverageNote}${note}</h3>${dimBar}${axisNote}${ambigNote}${flagNote}${sourceNote}<div class="gridscroll"><table><thead><tr><th class="rh">${axisMap?'Code':tr('Row')}</th><th class="rl"></th>`;
   for(const c of cols) h+=`<th>${esc(c)}<br><span class="cl">${esc(colLbl(c))}</span></th>`;
   h+='</tr></thead><tbody>';
   // Am Zeilenlabel ist die Mehrdeutigkeit am wichtigsten: dort steht EINE
@@ -1989,6 +2089,7 @@ function renderTemplate(tid, cells, rep){
         bs?BRIDGE_TIP()[bs]:'',
         am?ambigTip(am):'',
         fg?flagTip(tid,fg):''].filter(Boolean);
+      if(plan) parts.unshift(tid+' · r'+r+' · c'+c);
       const tip=parts.length?` title="${esc(parts.join(' · '))}"`:'';
       const selected=marked.has(r+'|'+c);
       const cls=`num${bs||am?' fwcell':''}${fg?' oddcell sev-'+fg[0]:''}${selected?' kpi-source':''}`;
@@ -1999,11 +2100,14 @@ function renderTemplate(tid, cells, rep){
         shapeStrip(shapeAt(rep,tid,r,c), v)}` : '';
       const shown=fmtTyped(v,dt,unit,dt==='monetary'?rate:1);
       const anchor=selected ? ` tabindex="-1" data-row="${esc(r)}" data-col="${esc(c)}" aria-label="${esc(tr('Source for {0}: {1}; row {2}, column {3}',sourceName,shown,r,c))}"` : '';
-      h+=`<td class="${cls}"${tip}${anchor}>${shown}${ctx}</td>`;
+      const origin=plan ? ` data-origin="${esc(tid)}" data-source-row="${esc(r)}" data-source-col="${esc(c)}"` : '';
+      const cell=`<td class="${cls}"${origin}${tip}${anchor}>${shown}${ctx}</td>`;
+      if(plan) plan.html.set(plan.sources.get(tid+'|'+r+'|'+c),cell);
+      else h+=cell;
     }
     h+='</tr>';
   }
-  return h+'</tbody></table></section>';
+  return plan ? '' : h+'</tbody></table></div></section>';
 }
 /* Was NICHT im Report steht — der eigentliche "Fehlt != Null"-Block.
    Als ein kompakter Kasten, nicht als ~43 leere Sektionen je Report: eine
@@ -2494,6 +2598,20 @@ async function renderReport(rep){
   // Klick auf eine Karte oeffnet ihre Erklaerung; der Link darin springt in die
   // Rohtabelle und klappt den Themenblock auf, der sie traegt.
   document.getElementById('ovSection').addEventListener('click',e=>{
+    const part=e.target.closest('[data-part]');
+    if(part){
+      const section=[...part.closest('article').querySelectorAll('section')].find(s=>s.dataset.template===part.dataset.part);
+      section?.querySelector('h3')?.focus();
+      section?.scrollIntoView({block:'center'});
+      return;
+    }
+    const column=e.target.closest('[data-column]');
+    if(column){
+      const box=column.parentElement.nextElementSibling;
+      const header=box.querySelector('thead tr').cells;
+      box.scrollLeft+=header[Number(column.dataset.column)].getBoundingClientRect().left-header[0].getBoundingClientRect().right;
+      return;
+    }
     const goto=e.target.closest('[data-goto]');
     if(goto){ e.preventDefault(); jumpToTemplate(goto.dataset.goto,goto.dataset.metric); return; }
     if(e.target.closest('[data-close]')){ OPENMETRIC=null; renderOverview(rep); return; }
@@ -2542,7 +2660,9 @@ async function renderReport(rep){
   const draw=()=>{
     const f=(document.getElementById('tfilter').value||'').toLowerCase();
     const c=document.getElementById('tcontainer');
-    const hit=tid=>!f || tid.toLowerCase().includes(f) ||
+    // Exact source IDs open just that part, including KPI deep links.
+    const exact=tids.find(id=>id.toLowerCase()===f && /[.][A-Z]$/.test(id));
+    const hit=tid=>exact ? tid===exact : !f || tid.toLowerCase().includes(f) ||
                    (TITLES.get(dpmCode(tid))||'').toLowerCase().includes(f);
     const all=new Map(), hits=new Map();
     const push=(m,id,t)=>{ (m.get(id)||m.set(id,[]).get(id)).push(t); };
@@ -2558,9 +2678,10 @@ async function renderReport(rep){
       // ohne bleiben sichtbar, aber leer — der Filter sucht über ALLE
       // Templates, auch über eingeklappte.
       const open=f ? mh.length>0 : OPENTHEMES.has(th.id);
+      const total=templateGroups(mine).size, matches=templateGroups(mh).size;
       const count=f
-        ? `${tr('{0} hits of {1}', mh.length, mine.length)}`
-        : (dec?`${tr('{0} of {1} templates with data', mine.length, dec)}`:`${mine.length} Templates`);
+        ? `${tr('{0} hits of {1}', matches, total)}`
+        : (total<mine.length ? total+(LANG==='de'?' Gruppen · ':' groups · '):'')+(dec?`${tr('{0} of {1} templates with data', mine.length, dec)}`:`${mine.length} Templates`);
       h+=`<details class="theme" data-t="${esc(th.id)}"${open?' open':''}>
         <summary>${esc(tr(th.label))}<span class="thcount">${esc(count)}</span>${f?'':themeBar(mine.length,dec)}</summary>
         <div class="tbody"></div></details>`;
@@ -2583,7 +2704,8 @@ async function renderReport(rep){
   };
   const fillTheme=async (rep,det,list)=>{
     const body=det.querySelector('.tbody');
-    if(body.dataset.done==='1' || body.dataset.loading==='1') return;
+    if(body.dataset.done==='1'){ fitColumns(body); return; }
+    if(body.dataset.loading==='1') return;
     body.dataset.loading='1';
     body.setAttribute('aria-busy','true');
     body.innerHTML='<div class="status" role="status">'+esc(LANG==='de'?'Tabelle wird vorbereitet…':'Preparing table…')+'</div>';
@@ -2611,10 +2733,11 @@ async function renderReport(rep){
     // Ein Streifen ist eine Zugabe, kein Wert — auf ihn zu warten hiesse, das
     // Rendern einer 6-MB-Datei unterzuordnen.
     if(!SHAPE) ensureShapes().then(()=>{ if(body.dataset.done==='1') redrawBody(body,list,rep); });
-    body.innerHTML=list.map(tid=>renderTemplate(tid, rep.templates.get(tid), rep)).join('')
+    body.innerHTML=renderGroups(list,rep)
       || `<div class="status">${cont&&cont._filtered
             ? tr('No template in this block matches the filter.')
             : tr('No analysable cells for this block — it is declared, but without data in our holdings.')}</div>`;
+    fitColumns(body);
     body.dataset.done='1';
     delete body.dataset.loading;body.removeAttribute('aria-busy');
     finishTemplateJump(body);
@@ -2633,6 +2756,20 @@ async function renderReport(rep){
     persist();
   }, true);
   cont.addEventListener('click',e=>{
+    const part=e.target.closest('[data-part]');
+    if(part){
+      const section=[...part.closest('article').querySelectorAll('section')].find(s=>s.dataset.template===part.dataset.part);
+      section?.querySelector('h3')?.focus();
+      section?.scrollIntoView({block:'center'});
+      return;
+    }
+    const column=e.target.closest('[data-column]');
+    if(column){
+      const box=column.parentElement.nextElementSibling;
+      const header=box.querySelector('thead tr').cells;
+      box.scrollLeft+=header[Number(column.dataset.column)].getBoundingClientRect().left-header[0].getBoundingClientRect().right;
+      return;
+    }
     const goto=e.target.closest('[data-goto]');
     if(goto){ e.preventDefault(); jumpToTemplate(goto.dataset.goto,goto.dataset.metric); return; }
     if(e.target.closest('[data-close]')){ OPENSEARCH=null; draw(); return; }
