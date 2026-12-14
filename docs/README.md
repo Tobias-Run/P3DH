@@ -44,6 +44,7 @@ validation. German-language documents are marked where applicable.
 
 - [Analyses after the full load](analysen_nach_vollload.md) *(German)*
 - [The Correction Game](korrekturspiel.md) *(German)*
+- [Do NPL, default and Stage 3 move together?](gleichlauf.md) *(German, training memo)*
 - [Research gaps](forschungsluecken.md) *(German)*
 - [Added value compared with EDAP](mehrwert_vs_edap.md) *(German)*
 - [Further analysis ideas](phase4_analysis_ideas.md)
