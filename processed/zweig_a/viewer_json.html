@@ -1345,7 +1345,7 @@ async function selectDataVersion(){
     const version=await getJSON('data_version.json');
     if(version===null) return;
     if(version.schema!==1 || !/^[a-f0-9]{40}$/.test(version.revision))
-      throw new Error(tr('Invalid dataset version'));
+      throw new Error('Invalid dataset version');
     DATA_REV=version.revision;
   }catch(e){
     // Local backwards compatibility when all origins report a missing pointer.
@@ -1575,7 +1575,7 @@ function buildFromIndex(idx, codebook){
   PROFILES=reg.profiles||[];
   AP_MANIFEST=codebook.advanced_peers||null;
   BM_MANIFEST=codebook.benchmark_parts||null;
-  if(BM_MANIFEST && BM_MANIFEST.schema!==1) throw new Error(tr('Unsupported benchmark manifest'));
+  if(BM_MANIFEST && BM_MANIFEST.schema!==1) throw new Error('Unsupported benchmark manifest');
   for(const [tid,cells] of Object.entries(codebook.ambig||{})) AMBIG.set(tid,cells);
   /* `alias` MUSS hier mit. Der Shard-Builder schreibt die gepflegten
      Kurznamen in den Index, und dieses Neuaufbauen des Datensatzes hat sie
@@ -4762,7 +4762,8 @@ document.getElementById('langBtn').onclick=()=>{
   /* Neu zeichnen, nicht nur Beschriftungen tauschen: Zahlen, Einheiten und
      Kennzahlnamen haengen alle an der Sprache. Ein halber Wechsel waere
      schlimmer als keiner — er saehe aus wie ein Darstellungsfehler. */
-  if(typeof route==='function') route();
+  if(startupError) showStartupError();
+  else if(typeof route==='function') route();
 };
 
 /* ===== Gespeicherte Sichten (#50 Punkt 5) ==================================
@@ -4816,6 +4817,13 @@ document.addEventListener('keydown',e=>{
 });
 
 /* ================= boot ================= */
+let startupError=null;
+function showStartupError(){
+  const message=startupError.message;
+  const detail=Object.hasOwn(DE,message)?tr(message):message;
+  document.getElementById('main').innerHTML='<div class="status">'+esc(tr('Error while loading:'))+' '+esc(detail)+
+    '<br><br>'+esc(tr('Serve from the repository root'))+': <code>python3 -m http.server 8766</code> → <code>/processed/zweig_a/viewer_json.html</code></div>';
+}
 async function init(){
   try{
     const bar=document.getElementById('progBar');
@@ -4843,8 +4851,8 @@ async function init(){
     main.addEventListener('pointerover',prefetchLabels);
     main.addEventListener('focusin',prefetchLabels);
   }catch(err){
-    document.getElementById('main').innerHTML='<div class="status">'+esc(tr('Error while loading:'))+' '+esc(err.message)+
-      '<br><br>'+esc(tr('Serve from the repository root'))+': <code>python3 -m http.server 8766</code> → <code>/processed/zweig_a/viewer_json.html</code></div>';
+    startupError=err;
+    showStartupError();
   }
 }
 init();
