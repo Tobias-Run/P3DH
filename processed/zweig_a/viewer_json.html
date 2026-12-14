@@ -607,26 +607,14 @@ const DE = {
   "1 template": "1 Template",
   "{0} templates": "{0} Templates",
   "Search by metric, template, title or module. For example, try FINDIS CQ1 or CODIS KM1. Modules": "Nach Kennzahl, Template, Titel oder Modul suchen. Beispiele sind FINDIS CQ1 oder CODIS KM1. Module",
-  "Dataset revision:": "Datenversion:",
-  "Advanced peer data SHA-256:": "SHA-256 der erweiterten Vergleichsdaten:",
-  "Reference:": "Referenz:",
-  "Peer basis:": "Vergleichsbasis:",
-  "Business-model pilot:": "Pilotprojekt Geschäftsmodelle:",
-  "Exact comparison report keys:": "Berichtsschlüssel der Vergleichsgruppe:",
-  "Membership review:": "Prüfstatus der Gruppenzusammensetzung:",
   "A high percentile means a high numerical value; interpret each metric separately.": "Ein hohes Perzentil steht für einen hohen Zahlenwert. Jede Kennzahl ist gesondert zu beurteilen.",
   "Current ownership classification; cluster mode can include explicit assumptions, not historical ownership at report date.": "Aktuelle Eigentümerstruktur. Cluster können ausdrücklich gekennzeichnete Annahmen enthalten. Historische Eigentumsverhältnisse zum Stichtag bleiben unberücksichtigt.",
   "One representative per known group/date/scope/framework; unknown parents are not proven independent.": "Ein Vertreter je bekannter Gruppe, Stichtag, Konsolidierungskreis und Regelwerk. Eine unbekannte Muttergesellschaft belegt keine Unabhängigkeit.",
   "Stable peer rosters; historical missing reports are not replaced; same date/scope/framework per percentile.": "Feste Vergleichsgruppen ohne Ersatz fehlender historischer Berichte. Für jedes Perzentil gelten derselbe Stichtag, Konsolidierungskreis und dasselbe Regelwerk.",
-  "Fitting method:": "Zuordnungsmethode:",
   "TREA/risk-profile cluster percentiles are suppressed because size/risk mix are fitting inputs.": "Für TREA und Risikoprofil entfallen Clusterperzentile, weil Größe und Risikostruktur bereits die Zuordnung bestimmen.",
   "Groups share size class, scope, date, framework, ownership and group role; at least five valid values per metric.": "Gruppen stimmen in Größenklasse, Konsolidierungskreis, Stichtag, Regelwerk, Eigentümerstruktur und Konzernrolle überein. Je Kennzahl sind mindestens fünf gültige Werte erforderlich.",
   "user-confirmed, not independently certified": "vom Nutzer bestätigt, ohne unabhängige Zertifizierung",
   "proposal, not economically validated": "Vorschlag, wirtschaftliche Eignung ungeprüft",
-  "; threshold ": "; Schwelle ",
-  "; weights ": "; Gewichte ",
-  "; maximum TREA size ratio ": "; maximales TREA-Größenverhältnis ",
-  "; cluster: ": "; Cluster: ",
   "The plausibility column flags unusual values among reports for the same cell. These values may be correct.": "Die Spalte plausibility kennzeichnet ungewöhnliche Werte im Vergleich zu anderen Meldungen derselben Zelle. Diese Werte können korrekt sein.",
   "Maximum TREA size ratio at anchor date: {0}×.": "Maximales TREA-Größenverhältnis am Referenzstichtag: {0}×.",
   "Stable peer groups": "Stabile Peergruppen",
@@ -4299,14 +4287,15 @@ function csvFeld(v){
    Binaerrest von 0,3876*1000. Zwoelf Stellen sind mehr, als irgendeine Zahl
    in diesem Bestand traegt, und machen die Datei lesbar. */
 const csvZahl=v=>(v==null||!isFinite(v)) ? '' : String(Number(v.toPrecision(12)));
+// Reproducibility keys are parsed by downstream tools. Only localise explanatory prose.
 function analysisSnapshotHeader(rows){
-  return ['# '+tr('Dataset revision:')+' '+(DATA_REV||'legacy-unversioned'),
-    '# '+tr('Advanced peer data SHA-256:')+' '+(AP_MANIFEST?.sha256||'unavailable'),
-    '# '+tr('Reference:')+' '+(BM_REF?BM_REF+'|'+activeFilters().d:'none'),
-    '# '+tr('Peer basis:')+' '+BM_PEER+tr('; cluster: ')+BM_CLUSTER,
-    '# '+tr('Business-model pilot:')+' '+(globalThis.BUSINESS_MODEL_PILOT?.version||'unavailable'),
-    '# '+tr('Exact comparison report keys:')+' '+JSON.stringify(rows.map(r=>r.key).sort()),
-    '# '+tr('Membership review:')+' '+(BM_CONFIRMED?tr('user-confirmed, not independently certified'):tr('proposal, not economically validated')),
+  return ['# Dataset revision: '+(DATA_REV||'legacy-unversioned'),
+    '# Advanced peer data SHA-256: '+(AP_MANIFEST?.sha256||'unavailable'),
+    '# Reference: '+(BM_REF?BM_REF+'|'+activeFilters().d:'none'),
+    '# Peer basis: '+BM_PEER+'; cluster: '+BM_CLUSTER,
+    '# Business-model pilot: '+(globalThis.BUSINESS_MODEL_PILOT?.version||'unavailable'),
+    '# Exact comparison report keys: '+JSON.stringify(rows.map(r=>r.key).sort()),
+    '# Membership review: '+(BM_CONFIRMED?tr('user-confirmed, not independently certified'):tr('proposal, not economically validated')),
     '# '+tr('A high percentile means a high numerical value; interpret each metric separately.')];
 }
 function referenceAnalysisCSV(){
@@ -4337,11 +4326,11 @@ function benchmarkCSV(rows, prof){
   k.push(...analysisSnapshotHeader(population));
   const metrics=sichtbareSpalten(prof);
   const statsByMetric=new Map(metrics.map(m=>[m.id,metricPeerGroups(population,m,prof)]));
-  if(BM_PEER!=='standard')k.push('# '+tr('Peer basis:')+' '+BM_PEER,
+  if(BM_PEER!=='standard')k.push('# Peer basis: '+BM_PEER,
     '# '+tr('Current ownership classification; cluster mode can include explicit assumptions, not historical ownership at report date.'),
     '# '+tr('One representative per known group/date/scope/framework; unknown parents are not proven independent.'),
-    '# '+tr('Advanced peer data SHA-256:')+' '+AP_MANIFEST.sha256);
-  if(BM_PEER==='cluster')k.push('# '+tr('Stable peer rosters; historical missing reports are not replaced; same date/scope/framework per percentile.'), '# '+tr('Fitting method:')+' '+AP_DATA.method+tr('; threshold ')+AP_DATA.threshold+tr('; weights ')+JSON.stringify(AP_DATA.weights)+tr('; maximum TREA size ratio ')+AP_DATA.max_size_ratio,
+    '# Advanced peer data SHA-256: '+AP_MANIFEST.sha256);
+  if(BM_PEER==='cluster')k.push('# '+tr('Stable peer rosters; historical missing reports are not replaced; same date/scope/framework per percentile.'), '# Fitting method: '+AP_DATA.method+'; threshold '+AP_DATA.threshold+'; weights '+JSON.stringify(AP_DATA.weights)+'; maximum TREA size ratio '+AP_DATA.max_size_ratio,
     '# '+tr('TREA/risk-profile cluster percentiles are suppressed because size/risk mix are fitting inputs.'));
   else if(BM_PEER==='bank_type')k.push('# '+tr('Groups share size class, scope, date, framework, ownership and group role; at least five valid values per metric.'));
   for(const z of CSV_CAVEATS()) k.push('# '+z);
