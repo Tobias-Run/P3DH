@@ -56,86 +56,122 @@
   footer{color:var(--muted);font-size:.8rem;line-height:1.55;margin-top:2.6rem;
          border-top:1px solid var(--rule);padding-top:1rem;max-width:38rem}
   .colophon{margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line)}
+  html[lang="en"] body [lang="de"], html[lang="de"] body [lang="en"]{display:none}
+  #language{float:right;cursor:pointer;background:transparent;color:inherit;border:1px solid currentColor;border-radius:4px;padding:.4rem .65rem}
 </style>
 </head>
 <body>
 <div class="topline"></div>
 <div class="wrap">
-  <p class="kicker">EBA Pillar 3 Data Hub · independent research</p>
-  <h1>Europe's banks publish everything. Almost no one can read it.</h1>
-  <p class="standfirst">Thousands of regulatory disclosures, machine-readable and free to
+  <button type="button" id="language" hidden>DE</button>
+  <p class="kicker" lang="en">EBA Pillar 3 Data Hub · independent research</p>
+  <p class="kicker" lang="de">EBA Pillar 3 Data Hub · unabhängige Forschung</p>
+  <h1 lang="en">Europe's banks publish everything. Almost no one can read it.</h1>
+  <h1 lang="de">Europas Banken legen alles offen. Kaum jemand kann es lesen.</h1>
+  <p class="standfirst" lang="en">Thousands of regulatory disclosures, machine-readable and free to
      download — and no way to compare two of them. This project builds that comparison.</p>
+  <p class="standfirst" lang="de">Tausende Offenlegungsberichte sind maschinenlesbar und frei verfügbar. Dieses Projekt macht sie miteinander vergleichbar.</p>
 
-  <a class="cta" href="processed/zweig_a/viewer_json.html">Open the viewer</a>
-  <a class="cta secondary" href="https://github.com/Tobias-Run/P3DH">Source on GitHub</a>
+  <a class="cta" href="processed/zweig_a/viewer_json.html" lang="en">Open the viewer</a>
+  <a class="cta" href="processed/zweig_a/viewer_json.html" lang="de">Viewer öffnen</a>
+  <a class="cta secondary" href="https://github.com/Tobias-Run/P3DH" lang="en">Source on GitHub</a>
+  <a class="cta secondary" href="https://github.com/Tobias-Run/P3DH" lang="de">Quellcode auf GitHub</a>
 
   <div class="figures">
-    <div class="fig"><b>882</b><span>reports</span></div>
-    <div class="fig"><b>2.30m</b><span>placed facts</span></div>
-    <div class="fig"><b>474</b><span>institutions (LEI)</span></div>
-    <div class="fig"><b>30</b><span>countries</span></div>
-    <div class="fig"><b>4,278</b><span>filings in the catalogue</span></div>
+    <div class="fig"><b>882</b><span lang="en">reports</span>
+  <span lang="de">Berichte</span></div>
+    <div class="fig"><b lang="en">2.30m</b><b lang="de">2,30 Mio.</b><span lang="en">placed facts</span>
+  <span lang="de">zugeordnete Datenpunkte</span></div>
+    <div class="fig"><b>474</b><span lang="en">institutions (LEI)</span>
+  <span lang="de">Institute (LEI)</span></div>
+    <div class="fig"><b>30</b><span lang="en">countries</span>
+  <span lang="de">Länder</span></div>
+    <div class="fig"><b lang="en">4,278</b><b lang="de">4.278</b><span lang="en">filings in the catalogue</span>
+  <span lang="de">Einreichungen im Katalog</span></div>
   </div>
-  <p class="note">Loaded in waves from the full catalogue. The viewer fetches a light index up
+  <p class="note" lang="en">Loaded in waves from the full catalogue. The viewer fetches a light index up
      front and each report on demand — derived from the same analytics layer that feeds the
      machine-readable branch, so the two cannot drift apart.</p>
+  <p class="note" lang="de">Die Berichte werden schrittweise aus dem Gesamtkatalog übernommen. Der Viewer lädt zunächst einen kompakten Index und ruft einzelne Berichte bei Bedarf ab. Viewer und maschinenlesbare Ausgabe nutzen dieselbe Datengrundlage.</p>
 
-  <h2>The problem is not access. It is comparison.</h2>
-  <p class="lede">The European Banking Authority now publishes large EU and EEA banks' prudential
+  <h2 lang="en">The problem is not access. It is comparison.</h2>
+  <h2 lang="de">Der Zugang ist einfach. Der Vergleich ist schwierig.</h2>
+  <p class="lede" lang="en">The European Banking Authority now publishes large EU and EEA banks' prudential
      disclosures — capital, credit risk, liquidity, pay — in one place, as structured
      XBRL-CSV. That was a genuine step forward, and it solved the wrong half of the problem. The
      official portal hands you one bank's archive at a time. It will not tell you whether a
      capital ratio is high, whether a country exposure is unusual, or whether a reported figure
      is plausible at all.</p>
-  <p>Those questions need the population as a yardstick. So we assembled it: every filing parsed,
+  <p class="lede" lang="de">Die Europäische Bankenaufsichtsbehörde (EBA) veröffentlicht die Angaben großer Banken aus EU und EWR zu Kapital, Kreditrisiko, Liquidität und Vergütung zentral als strukturierte XBRL-CSV-Dateien. Im offiziellen Portal erhält man für jede Bank ein eigenes Archiv. Ob eine Kapitalquote hoch, ein Länderengagement ungewöhnlich oder eine Zahl plausibel ist, lässt sich daraus allein kaum erkennen.</p>
+  <p lang="en">Those questions need the population as a yardstick. So we assembled it: every filing parsed,
      every data point resolved against the EBA's own dictionary, every template rebuilt with its
      real row and column labels — and then, crucially, compared across banks.</p>
-  <p>The difference shows up fast. One filing in this corpus reports fixed board pay of
+  <p lang="de">Dazu braucht man Vergleichswerte. Wir lesen die Meldungen ein, ordnen die Datenpunkte anhand des EBA-Datenmodells zu, rekonstruieren die Meldebögen mit den ursprünglichen Zeilen- und Spaltenbezeichnungen und vergleichen die Institute.</p>
+  <p lang="en">The difference shows up fast. One filing in this corpus reports fixed board pay of
      €11.7&nbsp;trillion for nine people, roughly three times Germany's GDP. Read on its own it
      looks like a number. Read against 330 comparable filings, whose median is €1.6&nbsp;million,
      it looks like what it is. We do not correct it — we mark it, and we say why.</p>
+  <p lang="de">Ein Beispiel aus dem Datenbestand zeigt den Unterschied. Ein Institut meldet für neun Vorstandsmitglieder eine feste Vergütung von 11,7&nbsp;Billionen Euro, rund das Dreifache des deutschen Bruttoinlandsprodukts. Der Median von 330 vergleichbaren Meldungen liegt bei 1,6&nbsp;Millionen Euro. Wir markieren den auffälligen Wert und erläutern den Grund. Der gemeldete Wert bleibt erhalten.</p>
 
-  <h2>What this does that the official portal does not</h2>
+  <h2 lang="en">What this does that the official portal does not</h2>
+  <h2 lang="de">Was der Viewer zusätzlich zum offiziellen Portal bietet</h2>
   <ul>
-    <li><b>Ranks and distributions.</b> Peer groups by size class, consolidation scope and
+    <li lang="en"><b>Ranks and distributions.</b> Peer groups by size class, consolidation scope and
         reference date; percentile bands rather than bare league tables. An outlier appears at
         the edge of a distribution, not at the top of a list.</li>
-    <li><b>Plausibility against the population.</b> Around 6% of reports carry a value outside
+  <li lang="de"><b>Rang und Verteilung.</b> Die Vergleichsgruppen richten sich nach Größenklasse, Konsolidierungskreis und Stichtag. Perzentile zeigen, wo ein Wert in der Verteilung liegt. Ausreißer sind am Rand erkennbar.</li>
+    <li lang="en"><b>Plausibility against the population.</b> Around 6% of reports carry a value outside
         the Tukey fences of their own peer group in a given metric. Flagged, never hidden,
         never altered.</li>
-    <li><b>Country exposure across banks.</b> Home-market share, a Herfindahl index of country
+  <li lang="de"><b>Plausibilitätsprüfung.</b> Bei rund 6&nbsp;% der Berichte liegt mindestens eine Kennzahl außerhalb der Tukey-Grenzen ihrer Vergleichsgruppe. Solche Werte bleiben sichtbar und unverändert.</li>
+    <li lang="en"><b>Country exposure across banks.</b> Home-market share, a Herfindahl index of country
         concentration, and an honest quality flag for the residual bucket. The median bank in
         this corpus keeps 82% of its exposure at home.</li>
-    <li><b>Time series across reference dates</b> — with the caveat that the taxonomy itself
+  <li lang="de"><b>Länderengagements im Vergleich.</b> Der Viewer zeigt den Heimatmarktanteil, den Herfindahl-Index der Länderkonzentration und einen Qualitätshinweis zur Restkategorie. Der Median des Heimatmarktanteils liegt in diesem Datenbestand bei 82&nbsp;%.</li>
+    <li lang="en"><b>Time series across reference dates</b> — with the caveat that the taxonomy itself
         changed between framework versions, and 103 institutions now span that break.</li>
+  <li lang="de"><b>Zeitreihen über mehrere Stichtage.</b> Zwischen den Versionen des Melderahmens hat sich die Taxonomie geändert. Bei 103 Instituten reicht die Zeitreihe über diesen Wechsel hinweg.</li>
   </ul>
 
-  <h2>What it is not</h2>
-  <p>It is not supervision, and it is not a scoreboard. Comparability across banks is genuinely
+  <h2 lang="en">What it is not</h2>
+  <h2 lang="de">Grenzen des Vergleichs</h2>
+  <p lang="en">It is not supervision, and it is not a scoreboard. Comparability across banks is genuinely
      limited: accounting standards differ, consolidation scopes differ, national options differ,
      and the reporting framework changed mid-corpus. Every ranking here carries that caveat, and
      we would rather say “we cannot tell” than imply a precision the data does not support.</p>
-  <p>A missing figure is not a zero. Banks may lawfully omit disclosures under CRR Article 432,
+  <p lang="de">Der Viewer dient weder der Bankenaufsicht noch der Benotung von Instituten. Rechnungslegung, Konsolidierungskreise und nationale Wahlrechte unterscheiden sich. Auch der Melderahmen hat sich im betrachteten Zeitraum geändert. Die Ranglisten weisen auf diese Grenzen hin.</p>
+  <p lang="en">A missing figure is not a zero. Banks may lawfully omit disclosures under CRR Article 432,
      and a template we cannot place is our gap, not theirs. The viewer distinguishes the two
      everywhere, because conflating them would quietly turn silence into evidence.</p>
+  <p lang="de">Ein fehlender Wert ist keine Null. Nach Artikel 432 CRR dürfen Institute unter bestimmten Voraussetzungen Angaben weglassen. Wenn wir einen Meldebogen nicht zuordnen können, liegt die Lücke bei uns. Der Viewer unterscheidet diese Fälle.</p>
 
-  <h2>Data and disclaimer</h2>
-  <p>Independent, <b>non-commercial research and educational</b> project. <b>Not affiliated with,
+  <h2 lang="en">Data and disclaimer</h2>
+  <h2 lang="de">Daten und Haftungsausschluss</h2>
+  <p lang="en">Independent, <b>non-commercial research and educational</b> project. <b>Not affiliated with,
      endorsed by, or connected to</b> the EBA, GLEIF, or any disclosing institution. All external
      data is publicly available and used for scientific and educational purposes.</p>
+  <p lang="de">Unabhängiges, <b>nicht kommerzielles Forschungs- und Bildungsprojekt</b>. Es besteht <b>keine Verbindung zur EBA, zu GLEIF oder zu den offenlegenden Instituten</b>. Diese Stellen unterstützen das Projekt nicht offiziell. Alle externen Daten sind öffentlich zugänglich und werden für Forschung und Lehre verwendet.</p>
   <table>
-    <tr><th>Data</th><th>Source</th></tr>
-    <tr><td>Public Pillar 3 disclosures (XBRL-CSV)</td><td>© European Banking Authority — Pillar 3 Data Hub / EDAP</td></tr>
-    <tr><td>Data point &amp; template labels</td><td>© European Banking Authority — DPM 2.0</td></tr>
-    <tr><td>LEI → entity names</td><td>© GLEIF (CC0)</td></tr>
-    <tr><td>FX reference rates</td><td>© European Central Bank</td></tr>
+    <tr><th lang="en">Data</th>
+  <th lang="de">Daten</th><th lang="en">Source</th>
+  <th lang="de">Quelle</th></tr>
+    <tr><td lang="en">Public Pillar 3 disclosures (XBRL-CSV)</td>
+  <td lang="de">Öffentliche Säule-3-Offenlegungen (XBRL-CSV)</td><td>© European Banking Authority — Pillar 3 Data Hub / EDAP</td></tr>
+    <tr><td lang="en">Data point &amp; template labels</td>
+  <td lang="de">Bezeichnungen von Datenpunkten und Meldebögen</td><td>© European Banking Authority — DPM 2.0</td></tr>
+    <tr><td lang="en">LEI → entity names</td>
+  <td lang="de">LEI und Institutsnamen</td><td>© GLEIF (CC0)</td></tr>
+    <tr><td lang="en">FX reference rates</td>
+  <td lang="de">Devisenreferenzkurse</td><td lang="en">© European Central Bank</td>
+  <td lang="de">© Europäische Zentralbank</td></tr>
   </table>
-  <p class="note"><b>No warranty.</b> Data is re-presented “as is” and may contain parsing or
+  <p class="note" lang="en"><b>No warranty.</b> Data is re-presented “as is” and may contain parsing or
      mapping errors — always verify against the official EBA source. Nothing here is investment,
      financial, legal or accounting advice. Full text:
      <a href="https://github.com/Tobias-Run/P3DH/blob/main/DISCLAIMER.md">DISCLAIMER.md</a>.</p>
+  <p class="note" lang="de"><b>Keine Gewähr.</b> Die Daten können Fehler bei der Verarbeitung oder Zuordnung enthalten. Maßgeblich ist die offizielle EBA-Quelle. Die Inhalte bieten keine Anlage-, Finanz-, Rechts- oder Bilanzierungsberatung. <a href="https://github.com/Tobias-Run/P3DH/blob/main/DISCLAIMER.md" hreflang="en">Vollständiger Haftungsausschluss (Englisch)</a>.</p>
 
-  <footer>
+  <footer lang="en">
     Original data © European Banking Authority and GLEIF. This repository's own code and derived
     presentations are provided for research and transparency.
     <a href="https://www.eba.europa.eu/risk-and-data-analysis/pillar-3-data-hub">EBA Pillar 3 Data Hub</a> ·
@@ -144,6 +180,32 @@
     chart may hold an opinion so long as it names its source. In no way affiliated with the
     publication; the typefaces and colour values are our own, and we left them the red rectangle.</div>
   </footer>
+  <footer lang="de">Originaldaten © Europäische Bankenaufsichtsbehörde und GLEIF. Der Quellcode und die daraus erstellten Darstellungen dienen der Forschung und Transparenz.
+    <a href="https://www.eba.europa.eu/risk-and-data-analysis/pillar-3-data-hub">EBA Pillar 3 Data Hub</a> · <a href="https://www.gleif.org/">GLEIF</a>.
+    <div class="colophon">Das Design orientiert sich an <i>The Economist</i>. Von dort stammt die Idee, dass eine Grafik eine Meinung vertreten darf, solange sie ihre Quelle nennt. Es besteht keine Verbindung zur Zeitschrift. Schriftarten und Farben haben wir selbst gewählt, das rote Rechteck bleibt beim Original.</div></footer>
 </div>
+<script>
+const languageButton=document.getElementById('language');
+function preferences(){
+  try { return JSON.parse(localStorage.getItem('p3dh')) || {}; }
+  catch { return {}; }
+}
+function setLanguage(lang){
+  const german=lang==='de';
+  document.documentElement.lang=german?'de':'en';
+  document.title=german?'EBA Säule 3 — Offenlegungen der Banken':'EBA Pillar 3 — Bank Disclosure Viewer';
+  languageButton.textContent=german?'EN':'DE';
+  languageButton.title=german?'Auf Englisch wechseln':'Switch to German';
+  languageButton.setAttribute('aria-label',languageButton.title);
+  languageButton.hidden=false;
+}
+languageButton.onclick=()=>{
+  const lang=document.documentElement.lang==='en'?'de':'en';
+  setLanguage(lang);
+  try { localStorage.setItem('p3dh', JSON.stringify({...preferences(),lang})); } catch {}
+};
+window.addEventListener('pageshow',()=>setLanguage(preferences().lang));
+setLanguage(preferences().lang);
+</script>
 </body>
 </html>

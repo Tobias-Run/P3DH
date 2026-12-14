@@ -413,7 +413,7 @@
   <h1>Pillar 3 Viewer</h1>
   <span class="pill" id="hsub" data-i18n>loading…</span>
   <nav class="tabs">
-    <button id="tabReports" class="on">Reports</button>
+    <button id="tabReports" data-i18n class="on">Reports</button>
     <button id="tabBenchmark">Benchmark</button>
     <button id="tabCompare"><span data-i18n>Compare</span> <span id="cmpN"></span></button>
   </nav>
@@ -427,8 +427,8 @@
     </details>
     <button class="iconbtn" id="langBtn" data-i18n-title title="Switch language">EN</button>
     <button class="iconbtn" id="themeBtn" data-i18n-title title="Toggle dark mode">◐</button>
-    <a class="hlink" href="../../index.html">About</a>
-    <a class="hlink" href="https://github.com/Tobias-Run/P3DH/blob/main/DISCLAIMER.md" title="Public data, research use — not affiliated with EBA/GLEIF">Disclaimer</a>
+    <a class="hlink" data-i18n href="../../index.html">About</a>
+    <a class="hlink" href="https://github.com/Tobias-Run/P3DH/blob/main/DISCLAIMER.md" data-i18n data-i18n-title title="Public data, research use — not affiliated with EBA/GLEIF">Disclaimer</a>
   </div>
 </header>
 <div class="layout">
@@ -441,7 +441,7 @@
       </div>
       <div class="selrow">
         <select id="fScope"><option value="" data-i18n>Scope: all</option>
-          <option value="CON">Consolidated</option><option value="IND">Individual</option></select>
+          <option value="CON" data-i18n>Consolidated</option><option value="IND" data-i18n>Individual</option></select>
         <select id="fDate"><option value="" data-i18n>Reference date: all</option></select>
       </div>
       <label class="gsii"><input type="checkbox" id="fGsii"> <span data-i18n>G-SII module filers only</span></label>
@@ -454,6 +454,7 @@
   </main>
 </div>
 <footer class="disc">
+  <div lang="en">
   Independent, non-commercial research project — <b>not affiliated with the EBA or GLEIF</b>.
   Public Pillar&nbsp;3 data © European Banking Authority; entity names © GLEIF; FX = ECB reference rates.
   Re-presented “as is” for scientific/educational use (fair use) — verify figures against the official EBA
@@ -461,6 +462,14 @@
   <div class="colophon">Design inspired by <i>The Economist</i> — to whom we owe the insight that a chart
   may hold an opinion as long as it names its source. In no way affiliated with the publication; typefaces
   and colour values are our own, and we left them the red rectangle.</div>
+</div>
+  <div lang="de" hidden>
+    Unabhängiges, nicht kommerzielles Forschungsprojekt – <b>keine Verbindung zur EBA oder zu GLEIF</b>.
+    Öffentliche Säule-3-Daten © Europäische Bankenaufsichtsbehörde, Institutsnamen © GLEIF, Wechselkurse gemäß EZB-Referenzkursen.
+    Unveränderte Wiedergabe für Forschung und Lehre (Fair Use). Zahlen anhand der offiziellen EBA-Quelle prüfen.
+    Keine Anlage- oder Rechtsberatung. <a href="https://github.com/Tobias-Run/P3DH/blob/main/DISCLAIMER.md" hreflang="en">Vollständiger Haftungsausschluss (Englisch)</a>.
+    <div class="colophon">Das Design orientiert sich an <i>The Economist</i>. Von dort stammt die Idee, dass eine Grafik eine Meinung vertreten darf, solange sie ihre Quelle nennt. Es besteht keine Verbindung zur Zeitschrift. Schriftarten und Farben haben wir selbst gewählt, das rote Rechteck bleibt beim Original.</div>
+  </div>
 </footer>
 
 <script src="business_model_pilot.js"></script>
@@ -544,6 +553,81 @@ function applyTheme(){ document.documentElement.dataset.theme = DARK?'dark':'lig
    Funktionswoertern. Eine vergessene Zeichenkette ist damit ein Befund und
    keine Geschmacksfrage. */
 const DE = {
+  "Pillar 3 Viewer (JSON) — P3DH": "Säule-3-Viewer (JSON) — P3DH",
+  "Germany": "Deutschland",
+  "Austria": "Österreich",
+  "Sweden": "Schweden",
+  "Luxembourg": "Luxemburg",
+  "Malta": "Malta",
+  "Portugal": "Portugal",
+  "Estonia": "Estland",
+  "Denmark": "Dänemark",
+  "Latvia": "Lettland",
+  "Czechia": "Tschechien",
+  "Cyprus": "Zypern",
+  "Greece": "Griechenland",
+  "Norway": "Norwegen",
+  "France": "Frankreich",
+  "Belgium": "Belgien",
+  "Iceland": "Island",
+  "Poland": "Polen",
+  "Ireland": "Irland",
+  "Italy": "Italien",
+  "Slovakia": "Slowakei",
+  "Romania": "Rumänien",
+  "Hungary": "Ungarn",
+  "Netherlands": "Niederlande",
+  "Lithuania": "Litauen",
+  "Bulgaria": "Bulgarien",
+  "Slovenia": "Slowenien",
+  "Croatia": "Kroatien",
+  "Liechtenstein": "Liechtenstein",
+  "Finland": "Finnland",
+  "Spain": "Spanien",
+  "Missing or invalid benchmark template {0}": "Benchmark-Template {0} fehlt oder ist ungültig",
+  "Source": "Quelle",
+  "Retry": "Erneut versuchen",
+  "Reports": "Berichte",
+  "About": "Über das Projekt",
+  "Disclaimer": "Haftungsausschluss",
+  "Full disclaimer": "Vollständiger Haftungsausschluss",
+  "Public data, research use — not affiliated with EBA/GLEIF": "Öffentliche Daten für Forschungszwecke – unabhängig von EBA und GLEIF",
+  "Consolidated": "Konsolidiert",
+  "Individual": "Einzelinstitut",
+  "Remove this view": "Diese Sicht entfernen",
+  "Invalid dataset version": "Ungültige Datensatzversion",
+  "Unsupported benchmark manifest": "Nicht unterstütztes Benchmark-Manifest",
+  "Serve from the repository root": "Im Stammverzeichnis des Repositorys starten",
+  "Large": "Groß",
+  "Other": "Sonstige",
+  "Large sub.": "Große Tochtergesellschaft",
+  "Column": "Spalte",
+  "{0} groups": "{0} Gruppen",
+  "1 group": "1 Gruppe",
+  "1 template": "1 Template",
+  "{0} templates": "{0} Templates",
+  "Search by metric, template, title or module. For example, try FINDIS CQ1 or CODIS KM1. Modules": "Nach Kennzahl, Template, Titel oder Modul suchen. Beispiele sind FINDIS CQ1 oder CODIS KM1. Module",
+  "Dataset revision:": "Datenversion:",
+  "Advanced peer data SHA-256:": "SHA-256 der erweiterten Vergleichsdaten:",
+  "Reference:": "Referenz:",
+  "Peer basis:": "Vergleichsbasis:",
+  "Business-model pilot:": "Pilotprojekt Geschäftsmodelle:",
+  "Exact comparison report keys:": "Berichtsschlüssel der Vergleichsgruppe:",
+  "Membership review:": "Prüfstatus der Gruppenzusammensetzung:",
+  "A high percentile means a high numerical value; interpret each metric separately.": "Ein hohes Perzentil steht für einen hohen Zahlenwert. Jede Kennzahl ist gesondert zu beurteilen.",
+  "Current ownership classification; cluster mode can include explicit assumptions, not historical ownership at report date.": "Aktuelle Eigentümerstruktur. Cluster können ausdrücklich gekennzeichnete Annahmen enthalten. Historische Eigentumsverhältnisse zum Stichtag bleiben unberücksichtigt.",
+  "One representative per known group/date/scope/framework; unknown parents are not proven independent.": "Ein Vertreter je bekannter Gruppe, Stichtag, Konsolidierungskreis und Regelwerk. Eine unbekannte Muttergesellschaft belegt keine Unabhängigkeit.",
+  "Stable peer rosters; historical missing reports are not replaced; same date/scope/framework per percentile.": "Feste Vergleichsgruppen ohne Ersatz fehlender historischer Berichte. Für jedes Perzentil gelten derselbe Stichtag, Konsolidierungskreis und dasselbe Regelwerk.",
+  "Fitting method:": "Zuordnungsmethode:",
+  "TREA/risk-profile cluster percentiles are suppressed because size/risk mix are fitting inputs.": "Für TREA und Risikoprofil entfallen Clusterperzentile, weil Größe und Risikostruktur bereits die Zuordnung bestimmen.",
+  "Groups share size class, scope, date, framework, ownership and group role; at least five valid values per metric.": "Gruppen stimmen in Größenklasse, Konsolidierungskreis, Stichtag, Regelwerk, Eigentümerstruktur und Konzernrolle überein. Je Kennzahl sind mindestens fünf gültige Werte erforderlich.",
+  "user-confirmed, not independently certified": "vom Nutzer bestätigt, ohne unabhängige Zertifizierung",
+  "proposal, not economically validated": "Vorschlag, wirtschaftliche Eignung ungeprüft",
+  "; threshold ": "; Schwelle ",
+  "; weights ": "; Gewichte ",
+  "; maximum TREA size ratio ": "; maximales TREA-Größenverhältnis ",
+  "; cluster: ": "; Cluster: ",
+  "The plausibility column flags unusual values among reports for the same cell. These values may be correct.": "Die Spalte plausibility kennzeichnet ungewöhnliche Werte im Vergleich zu anderen Meldungen derselben Zelle. Diese Werte können korrekt sein.",
   "Maximum TREA size ratio at anchor date: {0}×.": "Maximales TREA-Größenverhältnis am Referenzstichtag: {0}×.",
   "Stable peer groups": "Stabile Peergruppen",
   "Assumed ownership": "Angenommene Trägerschaft",
@@ -716,7 +800,7 @@ const DE = {
   "Search: name, ticker (BBVA), country… ( / )": "Suchen: Name, Kürzel (BBVA), Land… ( / )",
   "Country: all": "Land: alle",
   "Size class: all": "Größenklasse: alle",
-  "Scope: all": "Scope: alle",
+  "Scope: all": "Konsolidierung: alle",
   "Reference date: all": "Stichtag: alle",
   "G-SII module filers only": "nur G-SII-Modul-Melder",
   "Loading data…": "Lade Daten…",
@@ -998,7 +1082,7 @@ const DE = {
   "Absolute amounts are NOT comparable across institutions.":
     "Absolutbetraege sind institutsuebergreifend NICHT vergleichbar.",
   "Source: public Pillar 3 disclosures from the EBA Pillar 3 Data Hub ((c) EBA).":
-    "Quelle: oeffentliche Pillar-3-Offenlegungen aus dem EBA Pillar 3 Data Hub ((c) EBA).",
+    "Quelle: öffentliche Pillar-3-Offenlegungen aus dem EBA Pillar 3 Data Hub ((c) EBA).",
   "Accounting framework, scope of consolidation (CON/IND), national options and":
     "Rechnungslegung, Konsolidierungskreis (CON/IND), nationale Optionen und",
   "framework version (4.1 vs 4.2) differ between institutions —":
@@ -1006,7 +1090,7 @@ const DE = {
   "this table is indicative and NOT a supervisory metric.":
     "diese Tabelle ist indikativ und KEINE Aufsichtsmetrik.",
   "RF 4.2 covers the reference date 2026-03-31 only: every comparison":
-    "RF 4.2 umfasst ausschliesslich den Stichtag 2026-03-31: jeder Vergleich",
+    "RF 4.2 umfasst ausschließlich den Stichtag 2026-03-31: jeder Vergleich",
   "between framework versions is at the same time a comparison over time.":
     "zwischen den Meldewerk-Versionen ist zugleich ein Zeitvergleich.",
   "Column scale_finding: the absolute amounts of this report are off by a":
@@ -1015,7 +1099,7 @@ const DE = {
     "Faktor daneben (Verhaeltniszahlen bleiben gueltig). Spalte plausibility:",
   "distribution of their cell population — can be a correct particularity.":
     "Werte ausserhalb der Verteilung ihrer Zellpopulation — kann eine korrekte",
-  "Both are marked, not corrected.": "Besonderheit sein. Beides ist markiert, nicht korrigiert.",
+  "Both are marked, not corrected.": "Beide Befunde werden markiert, die Werte bleiben unverändert.",
   "Missing values are EMPTY and mean \"not disclosed or not placeable\" —":
     "Fehlende Werte sind LEER und bedeuten \"nicht offengelegt oder nicht",
   "not zero.": "platzierbar\" — nicht null.",
@@ -1079,6 +1163,8 @@ const tr = (s, ...a) => {
    Platzhalter. */
 function applyLang(){
   document.documentElement.lang = LANG;
+  document.title=tr('Pillar 3 Viewer (JSON) — P3DH');
+  for(const block of document.querySelectorAll('footer.disc > [lang]')) block.hidden=block.lang!==LANG;
   for(const el of document.querySelectorAll('[data-i18n]')){
     const k = el.getAttribute('data-i18n-src') || el.textContent.trim();
     if(!el.getAttribute('data-i18n-src')) el.setAttribute('data-i18n-src', k);
@@ -1090,8 +1176,8 @@ function applyLang(){
     el.setAttribute('placeholder', tr(k));
   }
   for(const el of document.querySelectorAll('[data-i18n-title]')){
-    const k = el.getAttribute('data-i18n-src') || el.getAttribute('title');
-    if(!el.getAttribute('data-i18n-src')) el.setAttribute('data-i18n-src', k);
+    const k = el.getAttribute('data-i18n-title-src') || el.getAttribute('title');
+    el.setAttribute('data-i18n-title-src', k);
     el.setAttribute('title', tr(k));
   }
 }
@@ -1259,7 +1345,7 @@ async function selectDataVersion(){
     const version=await getJSON('data_version.json');
     if(version===null) return;
     if(version.schema!==1 || !/^[a-f0-9]{40}$/.test(version.revision))
-      throw new Error('Invalid dataset version');
+      throw new Error(tr('Invalid dataset version'));
     DATA_REV=version.revision;
   }catch(e){
     // Local backwards compatibility when all origins report a missing pointer.
@@ -1417,7 +1503,9 @@ function kuerzelTrifft(name,q){
   const k=q.replace(/[^0-9a-zà-ÿ&]/g,'');
   return k.length>=2 && initialenVon(name).startsWith(k);
 }
-function refScope(s){ return s==='CON'?'Consolidated':s==='IND'?'Individual':s; }
+// Keep raw country values stable in shared links, filters and CSV records.
+const countryName=value=>value==='Czech'?'Czechia':value||'';
+function refScope(s){ return s==='CON'?tr('Consolidated'):s==='IND'?tr('Individual'):s; }
 function shortItype(t){
   return t==='Large highest EEA'?'Large':t==='Other highest EEA'?'Other':
          t==='Large subsidiaries'?'Large sub.':t;
@@ -1487,7 +1575,7 @@ function buildFromIndex(idx, codebook){
   PROFILES=reg.profiles||[];
   AP_MANIFEST=codebook.advanced_peers||null;
   BM_MANIFEST=codebook.benchmark_parts||null;
-  if(BM_MANIFEST && BM_MANIFEST.schema!==1) throw new Error('Unsupported benchmark manifest');
+  if(BM_MANIFEST && BM_MANIFEST.schema!==1) throw new Error(tr('Unsupported benchmark manifest'));
   for(const [tid,cells] of Object.entries(codebook.ambig||{})) AMBIG.set(tid,cells);
   /* `alias` MUSS hier mit. Der Shard-Builder schreibt die gepflegten
      Kurznamen in den Index, und dieses Neuaufbauen des Datensatzes hat sie
@@ -1640,7 +1728,7 @@ function ensureBenchmark(tids=null){
       if(!BM_REQUESTS.has(tid)){
         const part=BM_MANIFEST.templates[tid];
         if(!part || !/^benchmark\/[A-Za-z0-9._-]+\.json$/.test(part.path) || !/^[a-f0-9]{64}$/.test(part.sha256))
-          return Promise.reject(new Error('Missing or invalid benchmark template '+tid));
+          return Promise.reject(new Error(tr('Missing or invalid benchmark template {0}',tid)));
         const integrity='sha256-'+btoa(part.sha256.match(/../g).map(x=>String.fromCharCode(parseInt(x,16))).join(''));
         const promise=getJSON(part.path,integrity).then(data=>{
           for(const rep of REPORTS){
@@ -1682,7 +1770,7 @@ function passFilters(rep,f){
   const m=META.get(lei)||{};
   const name=bankName(rep.entityID);
   const hay=(name+' '+rep.entityID+' '+rep.baseCurrency+' '+rep.refPeriod+' '
-             +(m.country||'')).toLowerCase();
+             +(m.country||'')+' '+countryName(m.country)+' '+(DE[countryName(m.country)]||'')).toLowerCase();
   if(f.q && !hay.includes(f.q) && !kuerzelTrifft(name,f.q)
         && !aliasTrifft(rep.entityID,f.q)) return false;
   if(f.c && m.country!==f.c) return false;
@@ -1718,6 +1806,12 @@ function groupReports(reps){
   for(const e of g.values()) e.reps.sort((a,b)=>a.refPeriod.localeCompare(b.refPeriod));
   return [...g.values()];   // REPORTS ist nach Name sortiert -> Map haelt die Reihenfolge
 }
+let indexStats=null;
+function updateSummary(){
+  if(!indexStats) return;
+  document.getElementById('hsub').textContent=tr('{0} institutions · {1} reports · {2} facts',
+    nf(TOTAL_GROUPS,0,0), nf(indexStats.reports,0,0), nf(indexStats.facts,0,0));
+}
 let TOTAL_GROUPS=0;   // ungefilterte Gruppenzahl, einmal beim Boot bestimmt
 function renderReportList(){
   const f=activeFilters();
@@ -1734,7 +1828,7 @@ function renderReportList(){
     const cur=g.reps.find(r=>repKey(r)===activeKey) || g.reps[g.reps.length-1];
     const active=repKey(cur)===activeKey;
     const badges=(m.is_gsii==='true'?`<span class="badge gs" title="${esc(tr('files the G-SII disclosure module'))}">G-SII</span>`:'')+
-                 (m.institution_type?`<span class="badge it">${esc(shortItype(m.institution_type))}</span>`:'');
+                 (m.institution_type?`<span class="badge it">${esc(tr(shortItype(m.institution_type)))}</span>`:'');
     const chips=g.reps.map(r=>{
       const k=repKey(r);
       return `<a class="dchip${k===activeKey?' on':''}${PINS.has(k)?' pinned':''}"
@@ -1746,7 +1840,7 @@ function renderReportList(){
       <button class="pinbtn${PINS.has(repKey(cur))?' on':''}" data-k="${esc(repKey(cur))}"
         title="${esc(tr('Pin reference date {0} for comparison', cur.refPeriod))}">⊞</button>
       <div class="lei">${esc(g.name)}${aliasMarke(cur.entityID)}${badges}</div>
-      <div class="rmeta">${esc(m.country||'')}${m.country?' · ':''}${esc(refScope(g.scope))} · ${tr(g.reps.length>1?'{0} reference dates':'{0} reference date', g.reps.length)}</div>
+      <div class="rmeta">${esc(tr(countryName(m.country)))}${m.country?' · ':''}${esc(refScope(g.scope))} · ${tr(g.reps.length>1?'{0} reference dates':'{0} reference date', g.reps.length)}</div>
       <div class="dates">${chips}</div>
       ${active?`<div class="rdet">${cur.nt} Templates · ${esc(curLabel(cur))} · Framework ${esc(cur.framework)}</div>`:''}
       <div class="leicode">${esc(g.lei)}</div></div>`;
@@ -1781,9 +1875,14 @@ function initFilters(){
     const sel=document.getElementById(id);
     [...vals].sort().forEach(v=>{
       const o=document.createElement('option'); o.value=v;
-      o.textContent=(label?label(v):v); sel.appendChild(o); });
+      if(label){
+        o.setAttribute('data-i18n','');
+        o.dataset.i18nSrc=label(v);
+      }
+      o.textContent=label?tr(o.dataset.i18nSrc):v;
+      sel.appendChild(o); });
   };
-  fill('fCountry',countries); fill('fItype',itypes,shortItype); fill('fDate',dates);
+  fill('fCountry',countries,countryName); fill('fItype',itypes,shortItype); fill('fDate',dates);
   const rerender=event=>{ if(event?.target?.id!=='reportFilter')BM_CONFIRMED=false;renderReportList(); if(VIEW==='benchmark') renderBenchmark(); else if(BM_REF&&activeKey)renderOverview(byKey(activeKey)); shareState(); };
   ['fCountry','fItype','fScope','fDate'].forEach(id=>
     document.getElementById(id).addEventListener('change',rerender));
@@ -1930,7 +2029,7 @@ function renderGroup(key,ids,rep){
   const links=cols.map((x,i)=>`<button type="button" data-column="${i+1}" title="${esc(plan.cols.get(x)).replaceAll('"','&quot;')}">${x}</button>`).join('');
   return `<section class="joined" data-group="${esc(key)}"><h3 tabindex="-1">${heading}${plan.scale}</h3>
     <div class="parts">${plan.status.join(' · ')}</div>${plan.notes.join('')}
-    <div class="partlinks columns" hidden>${LANG==='de'?'Spalte':'Column'} ${links}</div>
+    <div class="partlinks columns" hidden>${tr('Column')} ${links}</div>
     <div class="gridscroll" tabindex="0" role="region" aria-label="${esc(key)}"><table><thead><tr>
     <th class="rl">${tr('Row')}</th>${headers}</tr></thead><tbody>${body}</tbody></table></div></section>`;
 }
@@ -2608,7 +2707,7 @@ async function renderReport(rep){
   const {lei,scope}=leiParts(rep.entityID);
   const nrec=NAMES.get(lei)||{};
   main.innerHTML=`<div class="rhead"><h2>${esc(bankName(rep.entityID))}</h2>
-    <div class="meta"><span class="leicode">${esc(lei)}</span>${nrec.jur?' · '+esc(nrec.jur):''} · ${esc(refScope(scope))}</div>
+    <div class="meta"><span class="leicode">${esc(lei)}</span>${nrec.jur?' · '+esc(tr(countryName(nrec.jur))):''} · ${esc(refScope(scope))}</div>
     <div class="meta">${tr('Reference date')} <b>${esc(rep.refPeriod)}</b> · ${tr('Currency')} ${
       curLabel(rep) ? `<b>${esc(curLabel(rep))}</b>` : `<span class="cl">${tr('not reported')}</span>`}${
       isMixedCur(rep)?` <span class="cl" title="${tr('This report does not file consistently in one currency. The one named first carries the majority of facts; the deviating templates use their own rate (#55).')}">— ${tr('varies by template')}</span>`:''}
@@ -2617,7 +2716,7 @@ async function renderReport(rep){
     <div id="ovSection"></div>
     <div id="tsSection"${entityReports(rep).length>=2?' class="ts-slot" aria-busy="true"><div class="status" role="status">'+esc(LANG==='de'?'Zeitreihe wird geladen…':'Loading time series…')+'</div>':'>'}</div>
     ${coverageBlock(rep)}
-    <div class="tfilter"><input id="tfilter" title="${[...new Set(MODULE_BY_TEMPLATE.values())].join(' · ')}" placeholder="${esc(tr('Metric, template, title, module…'))}">${controlsHTML()}</div>
+    <div class="tfilter"><input id="tfilter" aria-label="${esc(tr('Metric, template, title, module…'))}" title="${esc(tr('Search by metric, template, title or module. For example, try FINDIS CQ1 or CODIS KM1. Modules'))}: ${[...new Set(MODULE_BY_TEMPLATE.values())].join(' · ')}" placeholder="${esc(tr('Metric, template, title, module…'))}">${controlsHTML()}</div>
     <div id="tcontainer"></div>`;
   // Werte sofort aus dem eigenen Shard; die Peer-Einordnung braucht die anderen
   // Reports und kommt nach, sobald benchmark.json da ist.
@@ -2706,7 +2805,7 @@ async function renderReport(rep){
       const total=templateGroups(mine).size, matches=templateGroups(mh).size;
       const count=f
         ? `${tr('{0} hits of {1}', matches, total)}`
-        : (total<mine.length ? total+(LANG==='de'?' Gruppen · ':' groups · '):'')+(dec?`${tr('{0} of {1} templates with data', mine.length, dec)}`:`${mine.length} Templates`);
+        : (total<mine.length ? (total===1?tr('1 group'):tr('{0} groups',total))+' · ':'')+(dec?`${tr('{0} of {1} templates with data', mine.length, dec)}`:(mine.length===1?tr('1 template'):tr('{0} templates',mine.length)));
       h+=`<details class="theme" data-t="${esc(th.id)}"${open?' open':''}>
         <summary>${esc(tr(th.label))}<span class="thcount">${esc(count)}</span>${f?'':themeBar(mine.length,dec)}</summary>
         <div class="tbody"></div></details>`;
@@ -4073,7 +4172,7 @@ async function renderBenchmark(){
     newRows+=`<tr data-key="${esc(r.key)}"${cls?` class="${cls}"`:''}><td class="bank"><a href="#r/${r.lei}/${r.date}/${r.scope}">${esc(r.name)}</a>
         ${r.gsii?'<span class="badge gs">G-SII</span>':''}${qualityBadge(r.q,prof.tpl)}${sourceFindingBadge(r,prof)}${scaleBadge(r.q,prof.tpl)}${
           '<span class="bm-fence"></span>'}
-        <span class="sub">${esc(r.country)} · ${esc(r.itype)} · ${esc(r.scope)}</span>${peerEvidence(r)}</td>
+        <span class="sub">${esc(tr(countryName(r.country)))} · ${esc(tr(r.itype))} · ${esc(r.scope)}</span>${peerEvidence(r)}</td>
         <td>${esc(r.date)}</td>`;
     for(const c of spalten)
       newRows+=bmCell(c, r[c.id], BM_PCT?(pmaps.get(c.id)||new Map()).get(r.key):null,
@@ -4184,8 +4283,7 @@ const CSV_CAVEATS = () => [
  tr('between framework versions is at the same time a comparison over time.'),
  tr('Column scale_finding includes direction, extent, factor hypotheses and reference dates.'),
  tr('Ratios remain comparable only when numerator and denominator have the same scale.'),
- tr('Column plausibility: values outside the'),
- tr('distribution of their cell population — can be a correct particularity.'),
+ tr('The plausibility column flags unusual values among reports for the same cell. These values may be correct.'),
  tr('Both are marked, not corrected.'),
  tr('Missing values are EMPTY and mean "not disclosed or not placeable" —'),
  tr('not zero.'),
@@ -4202,14 +4300,14 @@ function csvFeld(v){
    in diesem Bestand traegt, und machen die Datei lesbar. */
 const csvZahl=v=>(v==null||!isFinite(v)) ? '' : String(Number(v.toPrecision(12)));
 function analysisSnapshotHeader(rows){
-  return ['# Dataset revision: '+(DATA_REV||'legacy-unversioned'),
-    '# Advanced peer data SHA-256: '+(AP_MANIFEST?.sha256||'unavailable'),
-    '# Reference: '+(BM_REF?BM_REF+'|'+activeFilters().d:'none'),
-    '# Peer basis: '+BM_PEER+'; cluster: '+BM_CLUSTER,
-    '# Business-model pilot: '+(globalThis.BUSINESS_MODEL_PILOT?.version||'unavailable'),
-    '# Exact comparison report keys: '+JSON.stringify(rows.map(r=>r.key).sort()),
-    '# Membership review: '+(BM_CONFIRMED?'user-confirmed, not independently certified':'proposal, not economically validated'),
-    '# A high percentile means a high numerical value; interpret each metric separately.'];
+  return ['# '+tr('Dataset revision:')+' '+(DATA_REV||'legacy-unversioned'),
+    '# '+tr('Advanced peer data SHA-256:')+' '+(AP_MANIFEST?.sha256||'unavailable'),
+    '# '+tr('Reference:')+' '+(BM_REF?BM_REF+'|'+activeFilters().d:'none'),
+    '# '+tr('Peer basis:')+' '+BM_PEER+tr('; cluster: ')+BM_CLUSTER,
+    '# '+tr('Business-model pilot:')+' '+(globalThis.BUSINESS_MODEL_PILOT?.version||'unavailable'),
+    '# '+tr('Exact comparison report keys:')+' '+JSON.stringify(rows.map(r=>r.key).sort()),
+    '# '+tr('Membership review:')+' '+(BM_CONFIRMED?tr('user-confirmed, not independently certified'):tr('proposal, not economically validated')),
+    '# '+tr('A high percentile means a high numerical value; interpret each metric separately.')];
 }
 function referenceAnalysisCSV(){
   const prof=bmProf(),rows=comparisonPopulation().rows,ref=analysisReference();
@@ -4239,13 +4337,13 @@ function benchmarkCSV(rows, prof){
   k.push(...analysisSnapshotHeader(population));
   const metrics=sichtbareSpalten(prof);
   const statsByMetric=new Map(metrics.map(m=>[m.id,metricPeerGroups(population,m,prof)]));
-  if(BM_PEER!=='standard')k.push('# Peer basis: '+BM_PEER,
-    '# Current ownership classification; cluster mode can include explicit assumptions, not historical ownership at report date.',
-    '# One representative per known group/date/scope/framework; unknown parents are not proven independent.',
-    '# Advanced peer data SHA-256: '+AP_MANIFEST.sha256);
-  if(BM_PEER==='cluster')k.push('# Stable peer rosters; historical missing reports are not replaced; same date/scope/framework per percentile.', '# Fitting method: '+AP_DATA.method+'; threshold '+AP_DATA.threshold+'; weights '+JSON.stringify(AP_DATA.weights)+'; maximum TREA size ratio '+AP_DATA.max_size_ratio,
-    '# TREA/risk-profile cluster percentiles are suppressed because size/risk mix are fitting inputs.');
-  else if(BM_PEER==='bank_type')k.push('# Groups share size class, scope, date, framework, ownership and group role; at least five valid values per metric.');
+  if(BM_PEER!=='standard')k.push('# '+tr('Peer basis:')+' '+BM_PEER,
+    '# '+tr('Current ownership classification; cluster mode can include explicit assumptions, not historical ownership at report date.'),
+    '# '+tr('One representative per known group/date/scope/framework; unknown parents are not proven independent.'),
+    '# '+tr('Advanced peer data SHA-256:')+' '+AP_MANIFEST.sha256);
+  if(BM_PEER==='cluster')k.push('# '+tr('Stable peer rosters; historical missing reports are not replaced; same date/scope/framework per percentile.'), '# '+tr('Fitting method:')+' '+AP_DATA.method+tr('; threshold ')+AP_DATA.threshold+tr('; weights ')+JSON.stringify(AP_DATA.weights)+tr('; maximum TREA size ratio ')+AP_DATA.max_size_ratio,
+    '# '+tr('TREA/risk-profile cluster percentiles are suppressed because size/risk mix are fitting inputs.'));
+  else if(BM_PEER==='bank_type')k.push('# '+tr('Groups share size class, scope, date, framework, ownership and group role; at least five valid values per metric.'));
   for(const z of CSV_CAVEATS()) k.push('# '+z);
   k.push('#');
   if(UA.has(prof.tpl)) k.push(
@@ -4659,6 +4757,8 @@ function langBtnLabel(){
 document.getElementById('langBtn').onclick=()=>{
   LANG = LANG==='en' ? 'de' : 'en';
   applyLang(); langBtnLabel(); persist();
+  updateSummary();
+  if(document.getElementById('sichtMenu').open) sichtenZeichnen();
   /* Neu zeichnen, nicht nur Beschriftungen tauschen: Zahlen, Einheiten und
      Kennzahlnamen haengen alle an der Sprache. Ein halber Wechsel waere
      schlimmer als keiner — er saehe aus wie ein Darstellungsfehler. */
@@ -4681,7 +4781,7 @@ function sichtenZeichnen(){
     + (SICHTEN.length
         ? SICHTEN.map(v=>`<div class="sichtzeile${v.h===jetzt?' aktiv':''}">
             <a href="${esc(v.h)}" data-go="${esc(v.n)}">${esc(v.n)}</a>
-            <button class="sichtweg" data-weg="${esc(v.n)}" title="Diese Sicht entfernen">×</button></div>`).join('')
+            <button class="sichtweg" data-weg="${esc(v.n)}" title="${esc(tr('Remove this view'))}">×</button></div>`).join('')
         : `<div class="cl" style="padding:.3rem 0">${tr('None yet. What is stored is the current link — so it can be passed on as well.')}</div>`);
   const feld=document.getElementById('sichtName');
   const legeAn=()=>{
@@ -4728,9 +4828,8 @@ async function init(){
     REPORTS.sort((a,b)=>(bankName(a.entityID)+a.refPeriod).localeCompare(bankName(b.entityID)+b.refPeriod));
     indexEntityReports();
     TOTAL_GROUPS=groupReports(REPORTS).length;
-    document.getElementById('hsub').textContent=
-      tr('{0} institutions · {1} reports · {2} facts',
-         nf(TOTAL_GROUPS,0,0), nf(idx.stats.reports,0,0), nf(idx.stats.facts,0,0));
+    indexStats=idx.stats;
+    updateSummary();
     initFilters(); wireList(); updateCmpBadge(); renderReportList(); route();
     // Fetch labels on intent, not on every idle callback: the benchmark and
     // collapsed overview never use the 9.4 MB decoded dictionary. Readers still
@@ -4745,7 +4844,7 @@ async function init(){
     main.addEventListener('focusin',prefetchLabels);
   }catch(err){
     document.getElementById('main').innerHTML='<div class="status">'+esc(tr('Error while loading:'))+' '+esc(err.message)+
-      '<br><br>Vom Repo-Root ausliefern: <code>python3 -m http.server 8766</code> → <code>/processed/zweig_a/viewer_json.html</code></div>';
+      '<br><br>'+esc(tr('Serve from the repository root'))+': <code>python3 -m http.server 8766</code> → <code>/processed/zweig_a/viewer_json.html</code></div>';
   }
 }
 init();
