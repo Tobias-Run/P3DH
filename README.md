@@ -53,6 +53,8 @@ because the market rewards honesty (for four out of five institutions that is
 not even measurable), but because the Data Hub itself changed the probability
 of detection.
 
+**[Do NPL, default and Stage 3 move together?](docs/gleichlauf.md)** *(German)* — A training example using 295 Pillar 3 reports. Commerzbank and Banco Santander illustrate how similar ratios can conceal different overlaps between credit classifications.
+
 ## 🔗 Live viewer (in the browser, no installation)
 
 **[Open the viewer directly](https://tobias-run.github.io/P3DH/processed/zweig_a/viewer_json.html)** — no clone, no server.
