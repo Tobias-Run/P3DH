@@ -19,14 +19,25 @@ def pruefe(browser, url):
         page.on('pageerror', lambda e: errors.append(str(e)))
         try:
             page.goto(url + REPORT, wait_until='networkidle')
+            assert page.evaluate('LANG') == 'en'
             initial = None
             for lang in ('en', 'de', 'en'):
                 page.evaluate('hash=>location.hash=hash', REPORT)
                 page.wait_for_selector('#tfilter')
                 if page.evaluate('LANG') != lang:
                     page.locator('#langBtn').click()
-                expected = 'Search: metric, template, title…' if lang == 'en' else 'Suchen: Kennzahl, Template, Titel…'
+                expected = 'Metric, template, title, module…' if lang == 'en' else 'Kennzahl, Template, Titel, Modul…'
                 page.wait_for_function('value=>document.querySelector("#tfilter")?.placeholder===value', arg=expected)
+                assert page.locator('html').get_attribute('lang') == lang
+                assert page.locator('#tfilter').get_attribute('aria-label') == expected
+                hint = page.locator('#tfilter').get_attribute('title')
+                assert ('Search by metric' if lang == 'en' else 'Nach Kennzahl') in hint
+                assert 'FINDIS CQ1' in hint and 'CODIS KM1' in hint
+                assert ('institutions' if lang == 'en' else 'Institute') in page.locator('#hsub').inner_text()
+                assert page.locator('#fScope option[value=CON]').text_content() == ('Consolidated' if lang == 'en' else 'Konsolidiert')
+                assert page.locator('#fCountry option[value=Italy]').text_content() == ('Italy' if lang == 'en' else 'Italien')
+                assert page.locator('footer.disc > [lang]:visible').get_attribute('lang') == lang
+                assert page.evaluate("tr('Retry')") == ('Retry' if lang == 'en' else 'Erneut versuchen')
                 values = page.evaluate('OV_METRICS().map(m=>[m.id,metricValue(byKey(activeKey),m)])')
                 if initial is None:
                     initial = values
@@ -68,6 +79,8 @@ def pruefe(browser, url):
                     tails = page.locator('.dsum b').all_text_contents()
                     assert tails, 'No outlier margin counts exercised'
                     assert all(not any(word in s.split() for word in (('links', 'rechts') if lang == 'en' else ('left', 'right'))) for s in tails)
+                    assert page.evaluate("CSV_CAVEATS().join(' ')").count(
+                        'The plausibility column' if lang == 'en' else 'Die Spalte plausibility') == 1
                     headers = page.evaluate('benchmarkCSV([],bmProf()).split("\\n").find(s=>s.startsWith("institution,"))')
                     assert headers.startswith('institution,lei,country,size_class,consolidation,reference_date,framework,')
                 cases += 1

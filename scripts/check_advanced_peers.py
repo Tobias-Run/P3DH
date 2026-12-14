@@ -90,7 +90,7 @@ def check():
                 assert out['clusters']==[clusters[0]] and out['suppressed'] and not out['notSuppressed']
                 assert out['defaultKey']!=out['advancedKey'] and '# Fitting method:' in out['csv']
                 assert 'ownership_status' in out['csv'] and 'peer_anchor_date' in out['csv']
-                assert 'Stable peer rosters' in out['csv']
+                assert ('Stable peer rosters' if lang=='en' else 'Feste Vergleichsgruppen') in out['csv']
                 roster=page.evaluate('AP_CLUSTERS.get(BM_CLUSTER).roster.slice().sort()')
                 for date in ['2025-12-31','2026-03-31']:
                     page.select_option('#fDate',date)
