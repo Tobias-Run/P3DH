@@ -26,6 +26,29 @@ Wir betrachten nur **Kredite und Darlehen** (Loans and advances), jeweils Zeile 
 
 Die Spalten für Stage 2 und 3 sind **Davon-Angaben**. Wir prüfen, wie weit sie die NPL erklären. Eine verbleibende Differenz nennen wir *Rest*. Der Rest ist eine Rechengröße. Seine Zuordnung zu einer bestimmten Bewertungskategorie erfordert weitere Informationen.
 
+### Wie sich die drei Begriffe überschneiden
+
+![Die EZB zeigt drei ineinanderliegende Flächen. Außen stehen die notleidenden Risikopositionen, darin die ausgefallenen und im Kern die wertgeminderten Positionen.](gleichlauf/ezb-npe.png)
+
+*Abb. 1 · © Europäische Zentralbank, 2017. [Leitfaden für Banken zu notleidenden Krediten](https://www.bankingsupervision.europa.eu/ecb/pub/pdf/guidance_on_npl.de.pdf#page=56), Abschnitt 5.1, Abbildung 2, S. 55 (PDF-Seite 56). Originalausschnitt für Schulungszwecke.*
+
+**Von außen nach innen gelesen** zeigt die Grafik, wo Unterschiede auftreten können. Eine Forderung kann etwa nach dem Ende des Ausfalls wegen der Bedingungen für die Rückkehr in den vertragsgemäß bedienten Bestand weiterhin als notleidend gelten. Innerhalb des Ausfallbestands können sich wiederum die Kriterien für die bilanzielle Wertminderung unterscheiden.
+
+**Für die Fallstudien ist der innere Bereich entscheidend.** Die EZB bezeichnet ihn als „wertgemindert“ nach IAS/IFRS. Das Schaubild von 2017 illustriert eine typische Konstellation. Es begründet keine ausnahmslose Mengenbeziehung für die heutigen IFRS-9-Stufen. Die Flächengrößen haben keine quantitative Bedeutung. Insbesondere lässt sich die Fläche zwischen Ausfall und Wertminderung nicht pauschal als Stage 2 lesen. Dafür brauchen wir die gesonderte Stage-2-Angabe aus EU CR1.
+
+<details>
+<summary>Originalgrafik der EBA mit der zusätzlichen Kategorie Forbearance</summary>
+
+![Die EBA zeigt die Kategorien Performing und Non-performing nebeneinander. Forbearance überschneidet sich mit beiden. Defaulted und Impaired sind im Bereich Non-performing eingezeichnet.](gleichlauf/eba-npe.png)
+
+*Abb. 2 · © European Banking Authority, 2014. [EBA/ITS/2013/03/rev1, Final draft ITS on supervisory reporting on forbearance and non-performing exposures](https://www.eba.europa.eu/documents/10180/449824/a55b9933-be43-4cae-b872-9184c90135b9/EBA-ITS-2013-03%20Final%20draft%20ITS%20on%20Forbearance%20and%20Non-performing%20exposures.pdf#page=7), S. 7. Originalausschnitt gemäß den [Nutzungsbedingungen der EBA](https://www.eba.europa.eu/find-out-about-us/legal-notice).*
+
+Die EBA legt die Fläche „Forbearance“ über beide Seiten. Zugeständnisse an Schuldner in finanziellen Schwierigkeiten können sowohl bei vertragsgemäß bedienten als auch bei notleidenden Krediten vorkommen. Wer den gesamten Forbearance-Bestand zu den NPL addiert, zählt die Schnittmenge doppelt.
+
+</details>
+
+Die Rechte an den beiden Originalabbildungen liegen bei EZB bzw. EBA. Sie sind von der MIT-Lizenz dieses Projekts ausgenommen.
+
 ## 2. Wie häufig stimmen die Beträge überein?
 
 Am **31. Dezember 2025** enthält der ausgewertete [Datenstand](https://github.com/Tobias-Run/P3DH/tree/20fc58ba79a4ebb114511de3dd1af96490ba3271) 436 Berichte. Nach den unten beschriebenen Filtern bleiben **295 Berichte**, davon 230 konsolidiert und 65 auf Einzelbasis. Jede Meldung zählt einmal. Ein Konzern kann mit mehreren Einheiten vertreten sein. Die Anteile sind weder nach Kreditvolumen gewichtet noch repräsentativ für alle europäischen Banken.
